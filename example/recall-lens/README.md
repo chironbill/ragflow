@@ -1,5 +1,7 @@
 # 召回镜｜初赛技术附件
 
+新电脑优先阅读[工作台使用说明](工作台使用说明.md)。Windows可用 `py -3.11 install.py tools` 创建本地环境，再运行 `py -3.11 demo.py check`。完整模型准备与Web复核分别见说明的SDK和工作台章节。
+
 面向汽车及零部件制造业，核对美国NHTSA公开召回申报的历次归档、数量差异和法规出处。以25E051和24V935为验证范围。10份原件来自NHTSA与美国政府出版局GovInfo，文件地址见 `catalog.json`，逐份在线下载比对的结果见 `evidence/source-check.json`。
 
 ## 本机使用
