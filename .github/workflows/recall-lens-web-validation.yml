@@ -1,0 +1,61 @@
+name: RecallLens Nexent Web validation
+on:
+  push:
+    branches: [ict-recall-lens-web-validation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  web:
+    if: github.repository == 'chironbill/ragflow'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare Nexent release
+        run: |
+          set -euo pipefail
+          df -h /
+          free -h
+          docker version
+          docker compose version
+          mkdir -p "$RUNNER_TEMP/nexent-output"
+          git init "$RUNNER_TEMP/nexent"
+          git -C "$RUNNER_TEMP/nexent" remote add origin https://github.com/ModelEngine-Group/nexent.git
+          git -C "$RUNNER_TEMP/nexent" fetch --depth=1 origin 42db9eeb6d7e5606e38db5efcec76ad4c349bdbc
+          git -C "$RUNNER_TEMP/nexent" checkout --detach FETCH_HEAD
+          cd "$RUNNER_TEMP/nexent"
+          cp deploy/env/.env.example deploy/env/.env
+          password="Nexent-$(openssl rand -hex 18)"
+          echo "::add-mask::$password"
+          sed -i "s/^NEXENT_SUPER_ADMIN_PASSWORD=.*/NEXENT_SUPER_ADMIN_PASSWORD=$password/" deploy/env/.env
+      - name: Run the official Web platform and data processor
+        working-directory: ${{ runner.temp }}/nexent
+        run: |
+          set -o pipefail
+          bash deploy.sh --defaults docker --version v2.9.1 --image-source general --components infrastructure,application,data-process --sandbox-mode lightweight --root-dir "$RUNNER_TEMP/nexent-data" 2>&1 | tee "$RUNNER_TEMP/nexent-output/deployment.log"
+          for attempt in $(seq 1 30); do
+            if curl -fsSL --max-time 8 http://127.0.0.1:3000/ -o "$RUNNER_TEMP/nexent-output/home.html"; then
+              echo "Official Web HTTP smoke check passed"
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
+      - name: Capture the platform page
+        run: |
+          google-chrome --headless --no-sandbox --disable-gpu --window-size=1440,1000 --screenshot="$RUNNER_TEMP/nexent-output/nexent-web.png" http://127.0.0.1:3000/
+      - name: Record service status
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/nexent-output"
+          docker ps -a --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}' > "$RUNNER_TEMP/nexent-output/containers.txt"
+          df -h / > "$RUNNER_TEMP/nexent-output/disk.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nexent-web-validation
+          path: ${{ runner.temp }}/nexent-output
+          retention-days: 5
