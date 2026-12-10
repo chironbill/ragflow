@@ -22,6 +22,10 @@ jobs:
           docker version
           docker compose version
           sudo sysctl -w vm.max_map_count=1048576
+          if ! fc-list ':lang=zh' | grep -q .; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq fonts-noto-cjk
+          fi
           # The official Elasticsearch image writes as uid 1000. GitHub's runner has a different uid.
           mkdir -p "$RUNNER_TEMP/nexent-data"
           sudo install -d -o 1000 -g "$(id -g)" -m 0775 "$RUNNER_TEMP/nexent-data/elasticsearch"

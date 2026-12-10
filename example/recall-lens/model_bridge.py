@@ -20,6 +20,10 @@ def content_text(msg):
 
 
 def decode_policy(messages):
+    system_text="\n".join(content_text(msg) for msg in messages if msg["role"] in {"system","developer"})
+    if not all(name in system_text for name in ("fetch_evidence","compare_filings")):
+        # Model health probes and automatic conversation titles use ordinary decoding.
+        return None
     user_turns=[content_text(msg) for msg in messages if msg["role"]=="user"]
     if not user_turns:
         return None
