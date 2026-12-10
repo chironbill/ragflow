@@ -132,7 +132,9 @@ def main():
         payload=import_payload(a.mcp,index_name)
         tools=payload["agent_info"]["agent_info"]["731"]["tools"]
         for tool in tools:
-            visible=lookup(catalog,"class_name",tool["class_name"])
+            visible=next((entry for entry in catalog
+                          if entry.get("source")==tool["source"]
+                          and (tool["name"] in {entry.get("name"),entry.get("origin_name")})),None)
             if not visible:
                 raise RuntimeError(f"工作台工具目录缺少{tool['class_name']}，请核对MCP状态和权限")
             if tool["source"]=="local" and isinstance(visible.get("params"),list):

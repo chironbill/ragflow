@@ -50,7 +50,7 @@ jobs:
           exit 1
       - name: Capture the platform page
         run: |
-          google-chrome --headless --no-sandbox --disable-gpu --window-size=1440,1000 --screenshot="$RUNNER_TEMP/nexent-output/nexent-web.png" http://127.0.0.1:3000/
+          google-chrome --headless --no-sandbox --disable-gpu --window-size=1440,1000 --virtual-time-budget=10000 --screenshot="$RUNNER_TEMP/nexent-output/nexent-web.png" http://127.0.0.1:3000/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
