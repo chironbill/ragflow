@@ -1,0 +1,31 @@
+{
+  "model": "qwen2.5-1.5b-q4km.gguf",
+  "endpoint": "http://127.0.0.1:8199/v1",
+  "answer": "The latest report shows 613 vehicles, the last report was 607, the API is 579, and the difference is 6.",
+  "facts": {
+    "latest_report": 613,
+    "last_report": 607,
+    "api": 579,
+    "difference": 6
+  },
+  "tool_calls": [
+    {
+      "id": "aBeZmWkuGbQwgajOEa2X9CnuAkZASpK1",
+      "function": {
+        "arguments": "{\"query\": \"25E051\"}",
+        "name": "search_recall"
+      },
+      "type": "function"
+    }
+  ],
+  "search_result": {
+    "matches": [
+      {
+        "campaign": "25E051",
+        "score": 100
+      }
+    ],
+    "unique_campaign": "25E051"
+  },
+  "scope": "local model and MCP integration"
+}

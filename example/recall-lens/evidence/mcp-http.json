@@ -1,0 +1,251 @@
+{
+  "protocol": "2025-11-25",
+  "tools": [
+    "search_recall",
+    "fetch_evidence",
+    "compare_filings",
+    "propose_alignment"
+  ],
+  "hits": [
+    {
+      "matches": [
+        {
+          "campaign": "25E051",
+          "score": 1
+        }
+      ],
+      "unique_campaign": "25E051"
+    }
+  ],
+  "fetch": {
+    "receipt": "5b7f92f91a13f07f37f9711acd2152f9bb464f290aadf33fd45839567ca28a34",
+    "campaign": "25E051",
+    "as_of": "",
+    "history": [
+      {
+        "date": "2025-09-03",
+        "population": 607,
+        "products": [
+          "NTE028A"
+        ],
+        "first_page_png": "pages/25E051-2025-09-03-p1.png",
+        "evidence": {
+          "asset_id": "sha256:7b10efdbe4c34b8196cad3de237bb78218dc914c720d535c4a5730ce65e52d36",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-0538.pdf",
+          "file": "25E051-2025-09-03.pdf",
+          "locator": "PDF p.1"
+        },
+        "bbox": [
+          505.16015625,
+          213.99462890625,
+          523.4273681640625,
+          225.72509765625
+        ]
+      },
+      {
+        "date": "2025-09-05",
+        "population": 613,
+        "products": [
+          "NTE028A"
+        ],
+        "first_page_png": "pages/25E051-2025-09-05-p1.png",
+        "evidence": {
+          "asset_id": "sha256:b43a1998dd6cb570bbde5a40b9bf9ccf32540794a598d5eeeb52e54d59833236",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-1934.pdf",
+          "file": "25E051-2025-09-05.pdf",
+          "locator": "PDF p.1"
+        },
+        "bbox": [
+          505.16015625,
+          213.99462890625,
+          523.4273681640625,
+          225.72509765625
+        ]
+      }
+    ],
+    "api": [
+      {
+        "population": 579,
+        "evidence": {
+          "asset_id": "sha256:944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+          "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E051000",
+          "file": "25E051-api.json",
+          "locator": "results rows 1"
+        }
+      }
+    ],
+    "acknowledgments": [
+      {
+        "population": 607,
+        "evidence": {
+          "asset_id": "sha256:12fac9408da5bbc8fdd3df16dddf7ea41a00b6272279338013e601ca852e314e",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25E051-5437.pdf",
+          "file": "25E051-acknowledgment.pdf",
+          "locator": "PDF p.1"
+        }
+      }
+    ],
+    "standards": [
+      {
+        "section": "571.110",
+        "review": null,
+        "edition": "2024-10-01",
+        "references": [
+          {
+            "edition": "2024-10-01",
+            "evidence": {
+              "asset_id": "sha256:d9e94b0f27745756b0c8cf87019b884dee901a4dd0929e681c31e3a768d94d31",
+              "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-49/CFR-2024-title49-vol6.xml",
+              "file": "CFR-2024-title49-vol6.xml",
+              "locator": "49 CFR 571.110"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "result": {
+    "status": "需核对不同来源的统计口径",
+    "filed_population": 613,
+    "difference_from_previous": 6,
+    "differing_populations": [
+      579,
+      607
+    ],
+    "case": {
+      "campaign": "25E051",
+      "as_of": "",
+      "history": [
+        {
+          "date": "2025-09-03",
+          "population": 607,
+          "products": [
+            "NTE028A"
+          ],
+          "first_page_png": "pages/25E051-2025-09-03-p1.png",
+          "evidence": {
+            "asset_id": "sha256:7b10efdbe4c34b8196cad3de237bb78218dc914c720d535c4a5730ce65e52d36",
+            "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-0538.pdf",
+            "file": "25E051-2025-09-03.pdf",
+            "locator": "PDF p.1"
+          },
+          "bbox": [
+            505.16015625,
+            213.99462890625,
+            523.4273681640625,
+            225.72509765625
+          ]
+        },
+        {
+          "date": "2025-09-05",
+          "population": 613,
+          "products": [
+            "NTE028A"
+          ],
+          "first_page_png": "pages/25E051-2025-09-05-p1.png",
+          "evidence": {
+            "asset_id": "sha256:b43a1998dd6cb570bbde5a40b9bf9ccf32540794a598d5eeeb52e54d59833236",
+            "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-1934.pdf",
+            "file": "25E051-2025-09-05.pdf",
+            "locator": "PDF p.1"
+          },
+          "bbox": [
+            505.16015625,
+            213.99462890625,
+            523.4273681640625,
+            225.72509765625
+          ]
+        }
+      ],
+      "api": [
+        {
+          "population": 579,
+          "evidence": {
+            "asset_id": "sha256:944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+            "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E051000",
+            "file": "25E051-api.json",
+            "locator": "results rows 1"
+          }
+        }
+      ],
+      "acknowledgments": [
+        {
+          "population": 607,
+          "evidence": {
+            "asset_id": "sha256:12fac9408da5bbc8fdd3df16dddf7ea41a00b6272279338013e601ca852e314e",
+            "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25E051-5437.pdf",
+            "file": "25E051-acknowledgment.pdf",
+            "locator": "PDF p.1"
+          }
+        }
+      ],
+      "standards": [
+        {
+          "section": "571.110",
+          "review": null,
+          "edition": "2024-10-01",
+          "references": [
+            {
+              "edition": "2024-10-01",
+              "evidence": {
+                "asset_id": "sha256:d9e94b0f27745756b0c8cf87019b884dee901a4dd0929e681c31e3a768d94d31",
+                "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-49/CFR-2024-title49-vol6.xml",
+                "file": "CFR-2024-title49-vol6.xml",
+                "locator": "49 CFR 571.110"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "summary": "25E051｜需核对不同来源的统计口径\n2025-09-03申报数量607，见25E051-2025-09-03.pdf（PDF p.1）。\n2025-09-05申报数量613，见25E051-2025-09-05.pdf（PDF p.1）。\n相邻申报版本差值+6。\n确认函数量607，见25E051-acknowledgment.pdf（PDF p.1）。\nAPI快照数量579，见25E051-api.json（results rows 1）。\n报告所引规范对应49 CFR 571.110，馆藏年度本2024-10-01，见CFR-2024-title49-vol6.xml。"
+  },
+  "stale": {
+    "status": "请重新检索",
+    "reason": "回执与当前召回、截止日或审核状态不一致"
+  },
+  "alignment": [
+    {
+      "candidates": [
+        {
+          "campaign": "24V935",
+          "section": "571.138",
+          "score": 1.0,
+          "evidence": [
+            {
+              "asset_id": "sha256:0f1330e12f1824443be10197fb7b642f10113530f22a2e9b62b0bfcaa343fa1c",
+              "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V935-1846.PDF",
+              "file": "24V935-2024-12-17.pdf",
+              "locator": "PDF p.1"
+            },
+            {
+              "asset_id": "sha256:0790e77bcdf021bfd81490b54d9483882c561e082b4e1341157a60e591974965",
+              "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V935-7885.PDF",
+              "file": "24V935-2024-12-23.pdf",
+              "locator": "PDF p.1"
+            }
+          ]
+        },
+        {
+          "campaign": "25E051",
+          "section": "571.110",
+          "score": 1.0,
+          "evidence": [
+            {
+              "asset_id": "sha256:7b10efdbe4c34b8196cad3de237bb78218dc914c720d535c4a5730ce65e52d36",
+              "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-0538.pdf",
+              "file": "25E051-2025-09-03.pdf",
+              "locator": "PDF p.1"
+            },
+            {
+              "asset_id": "sha256:b43a1998dd6cb570bbde5a40b9bf9ccf32540794a598d5eeeb52e54d59833236",
+              "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-1934.pdf",
+              "file": "25E051-2025-09-05.pdf",
+              "locator": "PDF p.1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "25E051-api.json": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E051000",
+  "25E051-acknowledgment.pdf": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25E051-5437.pdf",
+  "25E051-2025-09-03.pdf": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-0538.pdf",
+  "25E051-2025-09-05.pdf": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-1934.pdf",
+  "24V935-api.json": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24V935000",
+  "24V935-2024-12-17.pdf": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V935-1846.PDF",
+  "24V935-2024-12-23.pdf": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V935-7885.PDF",
+  "CFR-2025-title49-vol6.xml": "https://www.govinfo.gov/bulkdata/CFR/2025/title-49/CFR-2025-title49-vol6.xml",
+  "CFR-2025-title49-vol7.xml": "https://www.govinfo.gov/bulkdata/CFR/2025/title-49/CFR-2025-title49-vol7.xml",
+  "CFR-2024-title49-vol6.xml": "https://www.govinfo.gov/bulkdata/CFR/2024/title-49/CFR-2024-title49-vol6.xml"
+}

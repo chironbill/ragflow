@@ -1,0 +1,168 @@
+{
+  "total": 26,
+  "passed": 26,
+  "cases": [
+    {
+      "case": "25E051全量_最新申报",
+      "got": 613,
+      "want": 613,
+      "pass": true
+    },
+    {
+      "case": "25E051全量_版本差值",
+      "got": 6,
+      "want": 6,
+      "pass": true
+    },
+    {
+      "case": "25E051全量_状态",
+      "got": "需核对不同来源的统计口径",
+      "want": "需核对不同来源的统计口径",
+      "pass": true
+    },
+    {
+      "case": "25E051全量_口径差异",
+      "got": [
+        579,
+        607
+      ],
+      "want": [
+        579,
+        607
+      ],
+      "pass": true
+    },
+    {
+      "case": "25E051截止0904_只含当日之前",
+      "got": 607,
+      "want": 607,
+      "pass": true
+    },
+    {
+      "case": "25E051截止0904_无并行来源",
+      "got": [],
+      "want": [],
+      "pass": true
+    },
+    {
+      "case": "25E051截止0902_证据不足",
+      "got": "证据不足",
+      "want": "证据不足",
+      "pass": true
+    },
+    {
+      "case": "24V935全量_最新申报",
+      "got": 696281,
+      "want": 696281,
+      "pass": true
+    },
+    {
+      "case": "24V935全量_版本差值",
+      "got": 1977,
+      "want": 1977,
+      "pass": true
+    },
+    {
+      "case": "24V935截止1220_取早期版本",
+      "got": 694304,
+      "want": 694304,
+      "pass": true
+    },
+    {
+      "case": "24V935截止1216_证据不足",
+      "got": "证据不足",
+      "want": "证据不足",
+      "pass": true
+    },
+    {
+      "case": "检索_编号精确命中",
+      "got": "25E051",
+      "want": "25E051",
+      "pass": true
+    },
+    {
+      "case": "检索_零件名命中",
+      "got": "25E051",
+      "want": "25E051",
+      "pass": true
+    },
+    {
+      "case": "检索_车型命中",
+      "got": "24V935",
+      "want": "24V935",
+      "pass": true
+    },
+    {
+      "case": "检索_未命中不猜测",
+      "got": [],
+      "want": [],
+      "pass": true
+    },
+    {
+      "case": "本体候选_数量",
+      "got": 2,
+      "want": 2,
+      "pass": true
+    },
+    {
+      "case": "本体候选_25E051",
+      "got": true,
+      "want": true,
+      "pass": true
+    },
+    {
+      "case": "回执_同快照稳定",
+      "got": true,
+      "want": true,
+      "pass": true
+    },
+    {
+      "case": "回执_换截止日失效",
+      "got": false,
+      "want": false,
+      "pass": true
+    },
+    {
+      "case": "审核_空审核人拒绝",
+      "got": "抛出异常",
+      "want": "抛出异常",
+      "pass": true
+    },
+    {
+      "case": "本体归纳_真实独立原件数",
+      "got": 2,
+      "want": 2,
+      "pass": true
+    },
+    {
+      "case": "本体归纳_未审核不激活",
+      "got": [],
+      "want": [],
+      "pass": true
+    },
+    {
+      "case": "本体演进_批准后生效",
+      "got": "Model",
+      "want": "Model",
+      "pass": true
+    },
+    {
+      "case": "本体演进_生效字段挂到真实证据行",
+      "got": "results[0].Model",
+      "want": "results[0].Model",
+      "pass": true
+    },
+    {
+      "case": "本体演进_撤销后失效",
+      "got": [],
+      "want": [],
+      "pass": true
+    },
+    {
+      "case": "本体演进_两次审核可追溯",
+      "got": 2,
+      "want": 2,
+      "pass": true
+    }
+  ]
+}

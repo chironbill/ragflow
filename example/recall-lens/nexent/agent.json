@@ -1,0 +1,86 @@
+{
+  "agent_id": 731,
+  "agent_info": {
+    "731": {
+      "agent_id": 731,
+      "name": "recall_lens",
+      "display_name": "召回镜·监管证据核验",
+      "description": "关联召回报告版本、API表和法规归档的制造业复核智能体。",
+      "max_steps": 12,
+      "requested_output_tokens": 1800,
+      "is_main_agent": true,
+      "provide_run_summary": true,
+      "enable_memory": false,
+      "enabled": true,
+      "managed_agents": [],
+      "model_ids": [],
+      "model_names": [
+        "qwen2.5-1.5b-q4km.gguf"
+      ],
+      "skill_names": [
+        "recall-evidence",
+        "filing-diff",
+        "regulation-alignment"
+      ],
+      "prompt": "你负责核验公开的NHTSA召回资料。对含召回编号的问题先调用fetch_evidence，再用相同编号、日期与原样receipt调用compare_filings；未给编号先调用search_recall。关于规范候选时调用propose_alignment。按工具返回逐项引用来源和页号，区分申报版本、确认函与API。文字与图片来自公开原件。不要从单一型号、零件名称或报告推断某台车是否被召回。用中文，缺依据时明确待核查。",
+      "example_questions": [
+        "25E051为什么有607、613和579？",
+        "截至2024-12-20，24V935已经归档了多少数量？",
+        "25E051引用了哪项规范？证据在哪一页？"
+      ],
+      "greeting_message": "请输入NHTSA召回编号或公开材料中的零件名称。",
+      "tools": [
+        {
+          "class_name": "search_recall",
+          "name": "search_recall",
+          "origin_name": "search_recall",
+          "usage": "recall-lens",
+          "source": "mcp",
+          "params": {},
+          "description": "Find a campaign by number or documented product name.",
+          "inputs": "{\"query\":{\"type\":\"string\",\"description\":\"User campaign or product query\"}}",
+          "output_type": "string"
+        },
+        {
+          "class_name": "fetch_evidence",
+          "name": "fetch_evidence",
+          "origin_name": "fetch_evidence",
+          "usage": "recall-lens",
+          "source": "mcp",
+          "params": {},
+          "description": "Fetch version history, evidence and receipt.",
+          "inputs": "{\"campaign\":{\"type\":\"string\",\"description\":\"NHTSA campaign ID\"},\"as_of\":{\"type\":\"string\",\"description\":\"Optional ISO date YYYY-MM-DD\"}}",
+          "output_type": "string"
+        },
+        {
+          "class_name": "compare_filings",
+          "name": "compare_filings",
+          "origin_name": "compare_filings",
+          "usage": "recall-lens",
+          "source": "mcp",
+          "params": {},
+          "description": "Compare the exact evidence snapshot by campaign, date and receipt.",
+          "inputs": "{\"campaign\":{\"type\":\"string\",\"description\":\"NHTSA campaign ID\"},\"receipt\":{\"type\":\"string\",\"description\":\"Unchanged receipt returned by fetch_evidence\"},\"as_of\":{\"type\":\"string\",\"description\":\"Same optional ISO date\"}}",
+          "output_type": "string"
+        },
+        {
+          "class_name": "propose_alignment",
+          "name": "propose_alignment",
+          "origin_name": "propose_alignment",
+          "usage": "recall-lens",
+          "source": "mcp",
+          "params": {},
+          "description": "List candidate regulation links with evidence.",
+          "inputs": "{}",
+          "output_type": "string"
+        }
+      ]
+    }
+  },
+  "mcp_info": [
+    {
+      "mcp_server_name": "recall-lens",
+      "mcp_url": "http://host.docker.internal:8776/mcp"
+    }
+  ]
+}

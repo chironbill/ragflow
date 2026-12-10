@@ -1,0 +1,312 @@
+[
+  {
+    "field": "Component",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "f8e887626bddb4ccc545ec58cbb8a2b4b6240e04ff7112216b6d7500318d5ab7",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Component"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].Component"
+      }
+    ]
+  },
+  {
+    "field": "Consequence",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "ed69fff02ae0ef97a67b8a166a8beb07fe6dc01f60e89c58a37b8bbdaaf3ea8c",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Consequence"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].Consequence"
+      }
+    ]
+  },
+  {
+    "field": "Make",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "af7a2bddd76e49a903d3f2426b8e665c50a18c95bda8c35ffe9b0249d339b362",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Make"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].Make"
+      }
+    ]
+  },
+  {
+    "field": "Manufacturer",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "ef9d8b80ea9a7f8eeea634ebc3c2e1c55a52acba9d69f69ea1d8cfc73b072193",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Manufacturer"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].Manufacturer"
+      }
+    ]
+  },
+  {
+    "field": "Model",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "b02d2e452f629a8f6d57422c49d722ccb9cac09d6aac4930c87e605bfb36efee",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Model"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].Model"
+      }
+    ]
+  },
+  {
+    "field": "ModelYear",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "dbe3950f4d1b566654f3f20e614733ac38edabd11643fecc050bc1b66c173d29",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].ModelYear"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].ModelYear"
+      }
+    ]
+  },
+  {
+    "field": "NHTSACampaignNumber",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "15e75ae237ee014d66781bd2909b97624086291bd9f410f7681879d9e1be39df",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].NHTSACampaignNumber"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].NHTSACampaignNumber"
+      }
+    ]
+  },
+  {
+    "field": "Notes",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "7955dad1521a89485aabad00fe1c0c5da449839a9308b97c68a99613905317e2",
+    "rows": 16,
+    "assets": 1,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Notes"
+      }
+    ]
+  },
+  {
+    "field": "PotentialNumberofUnitsAffected",
+    "domain": "RecallApiRow",
+    "range": [
+      "integer"
+    ],
+    "id": "dd9b615a6586a29ae93cb6df0e7498eec876af90ed4b22ced57f4e0e3769e6d7",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].PotentialNumberofUnitsAffected"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].PotentialNumberofUnitsAffected"
+      }
+    ]
+  },
+  {
+    "field": "Remedy",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "e672bd7b11bf9e385050745a7ad47433b4c2023a26aea4909d7f906e49b93082",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Remedy"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].Remedy"
+      }
+    ]
+  },
+  {
+    "field": "ReportReceivedDate",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "f20ea393acfb6d868cceb734dc2d65cb19ee591f1631e63164ee44cd41aa3cb9",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].ReportReceivedDate"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].ReportReceivedDate"
+      }
+    ]
+  },
+  {
+    "field": "Summary",
+    "domain": "RecallApiRow",
+    "range": [
+      "string"
+    ],
+    "id": "f5a3290eef7ac94b8cb09b0f2168353032586283895e33ee4ec5908217f49186",
+    "rows": 17,
+    "assets": 2,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].Summary"
+      },
+      {
+        "file": "25E051-api.json",
+        "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+        "locator": "results[0].Summary"
+      }
+    ]
+  },
+  {
+    "field": "overTheAirUpdate",
+    "domain": "RecallApiRow",
+    "range": [
+      "boolean"
+    ],
+    "id": "73d0ed7547c7e5ca536a14b369b1fce0ad5e964e0287f267951d15a8257afac1",
+    "rows": 16,
+    "assets": 1,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].overTheAirUpdate"
+      }
+    ]
+  },
+  {
+    "field": "parkIt",
+    "domain": "RecallApiRow",
+    "range": [
+      "boolean"
+    ],
+    "id": "20f53925324d3e21b51d067a43f5b1f7fdb56d82b05d9ee0eea92270bac086bc",
+    "rows": 16,
+    "assets": 1,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].parkIt"
+      }
+    ]
+  },
+  {
+    "field": "parkOutSide",
+    "domain": "RecallApiRow",
+    "range": [
+      "boolean"
+    ],
+    "id": "53d5d53b3f29913e732101ad2bbc3524cbbc08bdde9efaf99335b0d8adccdcf9",
+    "rows": 16,
+    "assets": 1,
+    "evidence": [
+      {
+        "file": "24V935-api.json",
+        "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+        "locator": "results[0].parkOutSide"
+      }
+    ]
+  }
+]

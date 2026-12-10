@@ -1,0 +1,50 @@
+{
+  "completed_utc": "2026-12-09T13:17:00.091383+00:00",
+  "nexent_commit": "42db9eeb6d7e5606e38db5efcec76ad4c349bdbc",
+  "model": "qwen2.5-1.5b-q4km.gguf",
+  "scope": "official Nexent SDK agent_run with constrained local llama.cpp decoding",
+  "passed": 4,
+  "cases": [
+    {
+      "case": "versions",
+      "question": "请核对25E051的各版数量、差值和出处。",
+      "tools": [
+        "fetch_evidence",
+        "compare_filings"
+      ],
+      "answer": "25E051｜需核对不同来源的统计口径\n2025-09-03申报数量607，见25E051-2025-09-03.pdf（PDF p.1）。\n2025-09-05申报数量613，见25E051-2025-09-05.pdf（PDF p.1）。\n相邻申报版本差值+6。\n确认函数量607，见25E051-acknowledgment.pdf（PDF p.1）。\nAPI快照数量579，见25E051-api.json（results rows 1）。\n报告所引规范对应49 CFR 571.110，馆藏年度本2024-10-01，见CFR-2024-title49-vol6.xml。",
+      "trace": "versions.jsonl"
+    },
+    {
+      "case": "cutoff",
+      "question": "截至2024-12-20，24V935的申报数量是多少？",
+      "tools": [
+        "fetch_evidence",
+        "compare_filings"
+      ],
+      "answer": "24V935｜按截止日期给出已归档申报记录\n2024-12-17申报数量694304，见24V935-2024-12-17.pdf（PDF p.1）。\n截止日内仅一份申报，无法计算版本差值。\n报告所引规范对应49 CFR 571.138，馆藏年度本2024-10-01，见CFR-2024-title49-vol6.xml。",
+      "trace": "cutoff.jsonl"
+    },
+    {
+      "case": "alignment",
+      "question": "请核对零件NTE028A的申报数量和引用的法规。",
+      "tools": [
+        "search_recall",
+        "fetch_evidence",
+        "compare_filings",
+        "propose_alignment"
+      ],
+      "answer": "25E051｜需核对不同来源的统计口径\n2025-09-03申报数量607，见25E051-2025-09-03.pdf（PDF p.1）。\n2025-09-05申报数量613，见25E051-2025-09-05.pdf（PDF p.1）。\n相邻申报版本差值+6。\n确认函数量607，见25E051-acknowledgment.pdf（PDF p.1）。\nAPI快照数量579，见25E051-api.json（results rows 1）。\n报告所引规范对应49 CFR 571.110，馆藏年度本2024-10-01，见CFR-2024-title49-vol6.xml。\n待审核的候选条款：571.110",
+      "trace": "alignment.jsonl"
+    },
+    {
+      "case": "missing",
+      "question": "请查询没有对应记录的零件XYZ999999。",
+      "tools": [
+        "search_recall"
+      ],
+      "answer": "请核对编号，唯一匹配证据不足。",
+      "trace": "missing.jsonl"
+    }
+  ]
+}

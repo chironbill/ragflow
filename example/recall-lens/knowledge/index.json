@@ -1,0 +1,1111 @@
+{
+  "assets": {
+    "24V935-2024-12-17.pdf": {
+      "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V935-1846.PDF",
+      "sha256": "0f1330e12f1824443be10197fb7b642f10113530f22a2e9b62b0bfcaa343fa1c",
+      "bytes": 215772
+    },
+    "24V935-2024-12-23.pdf": {
+      "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V935-7885.PDF",
+      "sha256": "0790e77bcdf021bfd81490b54d9483882c561e082b4e1341157a60e591974965",
+      "bytes": 215749
+    },
+    "24V935-api.json": {
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=24V935000",
+      "sha256": "283724b470f93828cd78448f0cbf4581b958f97391ab9e03b0a0082c8ae44a26",
+      "bytes": 20101
+    },
+    "25E051-2025-09-03.pdf": {
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-0538.pdf",
+      "sha256": "7b10efdbe4c34b8196cad3de237bb78218dc914c720d535c4a5730ce65e52d36",
+      "bytes": 555205
+    },
+    "25E051-2025-09-05.pdf": {
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E051-1934.pdf",
+      "sha256": "b43a1998dd6cb570bbde5a40b9bf9ccf32540794a598d5eeeb52e54d59833236",
+      "bytes": 629600
+    },
+    "25E051-acknowledgment.pdf": {
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCAK-25E051-5437.pdf",
+      "sha256": "12fac9408da5bbc8fdd3df16dddf7ea41a00b6272279338013e601ca852e314e",
+      "bytes": 120581
+    },
+    "25E051-api.json": {
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=25E051000",
+      "sha256": "944273a3fb3d1729ce5099f4664e619090f282e5b12477bcbdec28c96a1b2092",
+      "bytes": 1146
+    },
+    "CFR-2024-title49-vol6.xml": {
+      "url": "https://www.govinfo.gov/bulkdata/CFR/2024/title-49/CFR-2024-title49-vol6.xml",
+      "sha256": "d9e94b0f27745756b0c8cf87019b884dee901a4dd0929e681c31e3a768d94d31",
+      "bytes": 6608180
+    },
+    "CFR-2025-title49-vol6.xml": {
+      "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-49/CFR-2025-title49-vol6.xml",
+      "sha256": "c1db3bd57e77b334a24feaac31c291a35f893daa7e414f58054f4c07b2d87dfb",
+      "bytes": 6844145
+    },
+    "CFR-2025-title49-vol7.xml": {
+      "url": "https://www.govinfo.gov/bulkdata/CFR/2025/title-49/CFR-2025-title49-vol7.xml",
+      "sha256": "aea471dfa8d179c052a5676cbb8c0a4cecd65274c7066c30188a06f05de42d04",
+      "bytes": 3731843
+    }
+  },
+  "versions": [
+    {
+      "source": "24V935-2024-12-17.pdf",
+      "campaign": "24V935",
+      "type": "filed_report",
+      "date": "2024-12-17",
+      "population": 694304,
+      "refs": [
+        {
+          "section": "571.138",
+          "page": 1
+        },
+        {
+          "section": "571.138",
+          "page": 1
+        },
+        {
+          "section": "571.138",
+          "page": 2
+        },
+        {
+          "section": "571.138",
+          "page": 2
+        },
+        {
+          "section": "571.138",
+          "page": 2
+        },
+        {
+          "section": "571.138",
+          "page": 3
+        },
+        {
+          "section": "571.138",
+          "page": 3
+        }
+      ],
+      "products": [
+        "Model 3",
+        "Model Y"
+      ],
+      "page": 1,
+      "bbox": [
+        504.78302001953125,
+        203.75498962402344,
+        543.6019897460938,
+        214.75498962402344
+      ],
+      "image": "pages/24V935-2024-12-17-p1.png",
+      "pages": 4
+    },
+    {
+      "source": "24V935-2024-12-23.pdf",
+      "campaign": "24V935",
+      "type": "filed_report",
+      "date": "2024-12-23",
+      "population": 696281,
+      "refs": [
+        {
+          "section": "571.138",
+          "page": 1
+        },
+        {
+          "section": "571.138",
+          "page": 1
+        },
+        {
+          "section": "571.138",
+          "page": 2
+        },
+        {
+          "section": "571.138",
+          "page": 2
+        },
+        {
+          "section": "571.138",
+          "page": 2
+        },
+        {
+          "section": "571.138",
+          "page": 3
+        },
+        {
+          "section": "571.138",
+          "page": 3
+        }
+      ],
+      "products": [
+        "Cybertruck",
+        "Model 3"
+      ],
+      "page": 1,
+      "bbox": [
+        504.78302001953125,
+        203.75498962402344,
+        543.6019897460938,
+        214.75498962402344
+      ],
+      "image": "pages/24V935-2024-12-23-p1.png",
+      "pages": 4
+    },
+    {
+      "source": "25E051-2025-09-03.pdf",
+      "campaign": "25E051",
+      "type": "filed_report",
+      "date": "2025-09-03",
+      "population": 607,
+      "refs": [
+        {
+          "section": "571.110",
+          "page": 1
+        },
+        {
+          "section": "571.110",
+          "page": 1
+        },
+        {
+          "section": "571.110",
+          "page": 2
+        }
+      ],
+      "products": [
+        "NTE028A"
+      ],
+      "page": 1,
+      "bbox": [
+        505.16015625,
+        213.99462890625,
+        523.4273681640625,
+        225.72509765625
+      ],
+      "image": "pages/25E051-2025-09-03-p1.png",
+      "pages": 6
+    },
+    {
+      "source": "25E051-2025-09-05.pdf",
+      "campaign": "25E051",
+      "type": "filed_report",
+      "date": "2025-09-05",
+      "population": 613,
+      "refs": [
+        {
+          "section": "571.110",
+          "page": 1
+        },
+        {
+          "section": "571.110",
+          "page": 1
+        },
+        {
+          "section": "571.110",
+          "page": 2
+        }
+      ],
+      "products": [
+        "NTE028A"
+      ],
+      "page": 1,
+      "bbox": [
+        505.16015625,
+        213.99462890625,
+        523.4273681640625,
+        225.72509765625
+      ],
+      "image": "pages/25E051-2025-09-05-p1.png",
+      "pages": 7
+    },
+    {
+      "source": "25E051-acknowledgment.pdf",
+      "campaign": "25E051",
+      "type": "acknowledgment",
+      "date": null,
+      "population": 607,
+      "refs": [
+        {
+          "section": "571.110",
+          "page": 1
+        }
+      ],
+      "products": [
+        "NTE028A",
+        "TRUCK"
+      ],
+      "page": 1,
+      "bbox": [
+        228.397705078125,
+        474.99462890625,
+        246.66490173339844,
+        486.72509765625
+      ],
+      "image": "pages/25E051-acknowledgment-p1.png",
+      "pages": 2
+    }
+  ],
+  "api_rows": [
+    {
+      "source": "24V935-api.json",
+      "row": 1,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2020"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 2,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2022"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 3,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2018"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 4,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2019"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 5,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL Y",
+      "year": "2021"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 6,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2021"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 7,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL Y",
+      "year": "2022"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 8,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2017"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 9,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL Y",
+      "year": "2020"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 10,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "CYBERTRUCK",
+      "year": "2024"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 11,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2023"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 12,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL Y",
+      "year": "2023"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 13,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL Y",
+      "year": "2025"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 14,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2025"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 15,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL Y",
+      "year": "2024"
+    },
+    {
+      "source": "24V935-api.json",
+      "row": 16,
+      "campaign": "24V935",
+      "population": 696281,
+      "component": "TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS",
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "year": "2024"
+    },
+    {
+      "source": "25E051-api.json",
+      "row": 1,
+      "campaign": "25E051",
+      "population": 579,
+      "component": "EQUIPMENT:OTHER:LABELS",
+      "make": "TRUCK CERT SERVICES",
+      "model": "LOAD CAPACITY MODIFICATION LABELS",
+      "year": "9999"
+    }
+  ],
+  "standards": [
+    {
+      "section": "571.110",
+      "title": "Tire selection and rims and motor home/recreation vehicle trailer load carrying capacity information for motor vehicles with a GVWR of 4,536 kilograms (10,000 pounds) or less.",
+      "paragraphs": [
+        "S1. Purpose and scope. This standard specifies requirements for tire selection to prevent tire overloading and for motor home/recreation vehicle trailer load carrying capacity information.",
+        "S2. Application. This standard applies to motor vehicles with a gross vehicle weight rating (GVWR) of 4,536 kilograms (10,000 pounds) or less, except for motorcycles, and to non-pneumatic spare tire assemblies for those vehicles.",
+        "S3. Definitions.",
+        "Accessory weight means the combined weight (in excess of those standard items which may be replaced) of automatic transmission, power steering, power brakes, power windows, power seats, radio, and heater, to the extent that these items are available as factory-installed equipment (whether installed or not).",
+        "Curb weight means the weight of a motor vehicle with standard equipment including the maximum capacity of fuel, oil, and coolant, and, if so equipped, air conditioning and additional weight optional engine.",
+        "Maximum loaded vehicle weight means the sum of—",
+        "(a) Curb weight;",
+        "(b) Accessory weight;",
+        "(c) Vehicle capacity weight; and",
+        "(d) Production options weight.",
+        "Light truck (LT) tire means a tire designated by its manufacturer as primarily intended for use on lightweight trucks or multipurpose passenger vehicles.",
+        "Non-pneumatic rim is used as defined in § 571.129.",
+        "Non-pneumatic spare tire assembly means a non-pneumatic tire assembly intended for temporary use in place of one of the pneumatic tires and rims that are fitted to a passenger car in compliance with the requirements of this standard.",
+        "Non-pneumatic tire and non-pneumatic tire assembly are used as defined in § 571.129.",
+        "Normal occupant weight means 68 kilograms times the number of occupants specified in the second column of Table I.",
+        "Occupant distribution means distribution of occupants in a vehicle as specified in the third column of Table I.",
+        "Passenger car tire means a tire intended for use on passenger cars, multipurpose passenger vehicles, and trucks, that have a gross vehicle weight rating (GVWR) of 10,000 pounds or less.",
+        "Production options weight means the combined weight of those installed regular production options weighing over 2.3 kilograms in excess of those standard items which they replace, not previously considered in curb weight or accessory weight, including heavy duty brakes, ride levelers, roof rack, heavy duty battery, and special trim.",
+        "Rim is used as defined in § 571.109.",
+        "Rim diameter means nominal diameter of the bead seat.",
+        "Rim size designation means rim diameter and width.",
+        "Rim type designation means the industry of manufacturer's designation for a rim by style or code.",
+        "Rim width means nominal distance between rim flanges.",
+        "Vehicle capacity weight means the rated cargo and luggage load plus 68 kilograms times the vehicle's designated seating capacity.",
+        "Vehicle maximum load on the tire means that load on an individual tire that is determined by distributing to each axle its share of the maximum loaded vehicle weight and dividing by two.",
+        "Vehicle normal load on the tire means that load on an individual tire that is determined by distributing to each axle its share of the curb weight, accessory weight, and normal occupant weight (distributed in accordance with Table I) and dividing by 2.",
+        "Wheel center member is used as defined in § 571.129.",
+        "S4. Requirements.",
+        "S4.1 General (a) Subject to the exceptions set forth in S4.1(b), vehicles shall be equipped with tires that meet the requirements of § 571.139.",
+        "(b) Notwithstanding the requirement in S4.1(a),",
+        "(1) Passenger cars may be equipped with pneumatic T-type temporary spare tire assemblies that meet the requirements of § 571.109 or non-pneumatic spare tire assemblies that meet the requirements of § 571.129 and S6 and S8 of this standard. Passenger cars equipped with a non-pneumatic spare tire assembly shall also meet the requirements of S4.3(e), S5, and S7 of this standard.",
+        "(2) Trailers may be equipped with ST tires, FI tires, or tires with a rim diameter code of 12 or below that meet the requirements of § 571.119.",
+        "S4.2 Tire load limits.",
+        "S4.2.1 Tire load limits for passenger cars.",
+        "S4.2.1.1 The vehicle maximum load on the tire shall not be greater than the applicable maximum load rating as marked on the sidewall of the tire.",
+        "S4.2.1.2 The vehicle normal load on the tire shall not be greater than 94 percent of the load rating at the vehicle manufacturer's recommended cold inflation pressure for that tire.",
+        "S4.2.2 Tire load limits for multipurpose passenger vehicles, trucks, buses, and trailers.",
+        "S4.2.2.1 Except as provided in S4.2.2.2, the sum of the maximum load ratings of the tires fitted to an axle shall not be less than the GAWR of the axle system as specified on the vehicle's certification label required by 49 CFR part 567. If the certification label shows more than one GAWR for the axle system, the sum shall be not less than the GAWR corresponding to the size designation of the tires fitted to the axle.",
+        "S4.2.2.2 When passenger car tires are installed on an MPV, truck, bus, or trailer, each tire's load rating is reduced by dividing it by 1.10 before determining, under S4.2.2.1, the sum of the maximum load ratings of the tires fitted to an axle.",
+        "S4.2.2.3 (a) For vehicles, except trailers with no designated seating positions, equipped with passenger car tires, the vehicle normal load on the tire shall be no greater than 94 percent of the derated load rating at the vehicle manufacturer's recommended cold inflation pressure for that tire.",
+        "(b) For vehicles, except trailers with no designated seating positions, equipped with LT tires, the vehicle normal load on the tire shall be no greater than 94 percent of the load rating at the vehicle manufacturer's recommended cold inflation pressure for that tire.",
+        "S4.3 Placard. Each vehicle, except for a trailer or incomplete vehicle, shall show the information specified in S4.3 (a) through (g), and may show, at the manufacturer's option, the information specified in S4.3 (h) and (i), on a placard permanently affixed to the driver's side B-pillar. In each vehicle without a driver's side B-pillar and with two doors on the driver's side of the vehicle opening in opposite directions, the placard shall be affixed on the forward edge of the rear side door. If the above locations do not permit the affixing of a placard that is legible, visible and prominent, the placard shall be permanently affixed to the rear edge of the driver's side door. If this location does not permit the affixing of a placard that is legible, visible and prominent, the placard shall be affixed to the inward facing surface of the vehicle next to the driver's seating position. This information shall be in the English language and conform in color and format, not including the border surrounding the entire placard, as shown in the example set forth in Figure 1 in this standard. At the manufacturer's option, the information specified in S4.3 (c), (d), and, as appropriate, (h) and (i) may be shown, alternatively to being shown on the placard, on a tire inflation pressure label which must conform in color and format, not including the border surrounding the entire label, as shown in the example set forth in Figure 2 in this standard. The label shall be permanently affixed and proximate to the placard required by this paragraph. The information specified in S4.3 (e) shall be shown on both the vehicle placard and on the tire inflation pressure label (if such a label is affixed to provide the information specified in S4.3 (c), (d), and, as appropriate, (h) and (i)) may be shown in the format and color scheme set forth in Figures 1 and 2. If the vehicle is a motor home and is equipped with a propane supply, the weight of full propane tanks must be included in the vehicle's unloaded vehicle weight. If the vehicle is a motor home and is equipped with an on-board potable water supply, the weight of such on-board water must be treated as cargo.",
+        "(a) Vehicle capacity weight expressed as “The combined weight of occupants and cargo should never exceed XXX kilograms or XXX pounds”;",
+        "(b) Designated seated capacity (expressed in terms of total number of occupants and number of occupants for each front and rear seat location);",
+        "(c) Vehicle manufacturer's recommended cold tire inflation pressure for front, rear and spare tires, subject to the limitations of S4.3.4. For full size spare tires, the statement “see above” may, at the manufacturer's option replace manufacturer's recommended cold tire inflation pressure. If no spare tire is provided, the word “none” must replace the manufacturer's recommended cold tire inflation pressure.",
+        "(d) Tire size designation, indicated by the headings “size” or “original tire size” or “original size,” and “spare tire” or “spare,” for the tires installed at the time of the first purchase for purposes other than resale. For full size spare tires, the statement “see above” may, at the manufacturer's option replace the tire size designation. If no spare tire is provided, the word “none” must replace the tire size designation;",
+        "(e) On the vehicle placard, “Tire and Loading Information and, on the tire inflation pressure label, “Tire Information”;",
+        "(f) “See Owner's Manual for Additional Information”;",
+        "(g) For a vehicle equipped with a non-pneumatic spare tire assembly, the tire identification code with which that assembly is labeled pursuant to the requirements of S4.3(a) of 571.129, New Non-Pneumatic Tires for Passenger Cars;",
+        "(h) At the manufacturer's option, identifying information provided in any alphanumeric and or barcode form, located vertically, along the right edge or the left edge of the placard or the label, or horizontally, along the bottom edge of the placard or the label; and",
+        "(i) At the manufacturer's option, the load range identification symbol, load index, and speed rating, located immediately to the right of the tire size designation listed in accordance with S4.3(d) above.",
+        "S4.3.1 Requirements for vehicles manufactured in two or more stages. A placard or placard and label shall be affixed to the completed vehicle by the final-stage manufacturer in accordance with S4.3 and with the vehicle capacity weight and seating designations as finally manufactured.",
+        "S4.3.2 Requirements for altered vehicles. Except as provided in S10, a new placard or placard and label shall be affixed, so as to obscure the original placard, to an altered vehicle that has previously been certified in accordance with § 567.4 or § 567.5, other than by the addition, substitution, or removal of readily attachable components such as mirrors or tire and rim assemblies, or minor finishing operations such as painting, or who alters the vehicle in such a manner that its stated weight ratings are no longer valid, before the first purchase of the vehicle in good faith for purposes other than resale, containing accurate information for the altered vehicle, in accordance with S4.3.",
+        "S4.3.3 Additional labeling information for vehicles other than passenger cars. Each vehicle shall show the size designation and, if applicable, the type designation of rims (not necessarily those on the vehicle) appropriate for the tire appropriate for use on that vehicle, including the tire installed as original equipment on the vehicle by the vehicle manufacturer, after each GAWR listed on the certification label required by § 567.4 or § 567.5 of this chapter. This information shall be in the English language, lettered in block capitals and numerals not less than 2.4 millimeters high and in the following format:",
+        "S4.3.4 No inflation pressure other than the maximum permissible inflation pressure may be shown on the placard and, if any, tire inflation pressure label unless—",
+        "(a) It is less than the maximum permissible inflation pressure;",
+        "(b) It is appropriate for the load limits as calculated in accordance with S4.2; and",
+        "(c) The tire load rating specified in a submission by an individual manufacturer, pursuant to S4.1.1(a) of § 571.139 or contained in one of the publications described in S4.1.1(b) of § 571.139, for the tire size at that inflation pressure is not less than the vehicle maximum load and the vehicle normal load on the tire for those vehicle loading conditions.",
+        "S4.3.5 Requirements for trailers. Each trailer, except for an incomplete vehicle, must show the information specified in S4.3 (c) through (g), and may show the information specified in S4.3 (h) and (i), on a placard permanently affixed proximate to the certification label specified in 49 CFR part 567. Additionally, each trailer must on its placard contain a cargo capacity statement expressed as “The weight of cargo should never exceed XXX kilograms or XXX pounds” in the same location on the placard specified for the “vehicle capacity weight” statement required by this standard. At the manufacturer's option, the information specified in S4.3 (c), (d), (h) and (i) may be shown, alternatively, on a tire inflation pressure label, and conform in color and format, not including the border surrounding the entire label, as specified in the example set forth in Figure 2 in this standard. The label shall be permanently affixed and proximate to the placard required by this paragraph. The information specified in S4.3 (e) shall be shown on both the vehicle placard and on the tire inflation pressure label (if such a label is affixed to provide the information specified in S4.3 (c), (d), (h) and (i)) in the format and color scheme set forth in Figures 1 and 2. If the vehicle is a recreation vehicle trailer and is equipped with a propane supply, the weight of full propane tanks must be included in the vehicle's unloaded vehicle weight. If the vehicle is a recreation vehicle trailer and is equipped with an on-board potable water supply, the weight of such on-board water must be treated as cargo.",
+        "S4.4 Rims.",
+        "S4.4.1 Requirements. Each rim shall:",
+        "(a) Be constructed to the dimensions of a rim that is listed by the manufacturer of the tires as suitable for use with those tires, in accordance with S4 of § 571.139.",
+        "(b) Except for trailers, in the event of rapid loss of inflation pressure with the vehicle traveling in a straight line at a speed of 97 km/h (60 mph), retain the deflated tire until the vehicle can be stopped with a controlled braking application.",
+        "S4.4.2. Rim markings for vehicles other than passenger cars. Each rim or, at the option of the manufacturer in the case of a single-piece wheel, each wheel disc shall be marked with the information listed in S4.4.2 (a) through (e), in lettering not less than 3 millimeters in height, impressed to a depth or, at the option of the manufacturer, embossed to a height of not less than 0.125 millimeters. The information listed in S4.4.2 (a) through (c) shall appear on the outward side. In the case of rims of multi piece construction, the information listed in S4.4.2 (a) through (e) shall appear on the rim base and the information listed in S4.4.2 (b) and (d) shall also appear on each other part of the rim.",
+        "(a) A designation that indicates the source of the rim's published nominal dimensions, as follows:",
+        "(1) “T” indicates The Tire and Rim Association.",
+        "(2) “E” indicates The European Tyre and Rim Technical Organization.",
+        "(3) “J” indicates Japan Automobile Tire Manufacturers” Association, Inc.",
+        "(4) “L” indicates ABPA (Brazil), a.k.a. Associacao Latino Americana De Pneus E Aros.",
+        "(5) “F” indicates Tire and Rim Engineering Data Committee of South Africa (Tredco).",
+        "(6) “S” indicates Scandinavian Tire and Rim Organization (STRO).",
+        "(7) “A” indicates The Tyre and Rim Association of Australia.",
+        "(8) “I” indicates Indian Tyre Technical Advisory Committee (ITTAC).",
+        "(9) “R” indicates Argentine Institute of Rationalization of Materials, a.k.a. Instituto Argentino de Racionalización de Materiales, (ARAM).",
+        "(10) “N” indicates an independent listing pursuant to S4.1 of § 571.139 or S5.1(a) of § 571.119.",
+        "(b) The rim size designation, and in case of multipiece rims, the rim type designation. For example: 20 × 5.50, or 20 × 5.5.",
+        "(c) The symbol DOT, constituting a certification by the manufacturer of the rim that the rim complies with all applicable Federal motor vehicle safety standards.",
+        "(d) A designation that identifies the manufacturer of the rim by name, trademark, or symbol.",
+        "(e) The month, day and year or the month and year of manufacture, expressed either numerically or by use of a symbol, at the option of the manufacturer. For example: “September 4, 2001” may be expressed numerically as: “90401”, “904, 01” or “01, 904”; “September 2001” may be expressed as: “901”, “9, 01” or “01, 9”.",
+        "(1) Any manufacturer that elects to express the date of manufacture by means of a symbol shall notify NHTSA in writing of the full names and addresses of all manufacturers and brand name owners utilizing that symbol and the name and address of the trademark owner of that symbol, if any. The notification shall describe in narrative form and in detail how the month, day, and year or the month and year are depicted by the symbol. Such description shall include an actual size graphic depiction of the symbol, showing and/or explaining the interrelationship of the component parts of the symbol as they will appear on the rim or single piece wheel disc, including dimensional specifications, and where the symbol will be located on the rim or single piece wheel disc. The notification shall be received by NHTSA not less than 60 calendar days before the first use of the symbol. The notification shall be mailed to National Highway Traffic Safety Administration, West Building, 1200 New Jersey Ave. SE, Washington, DC 20590. All information provided to NHTSA under this paragraph will be placed in the public docket.",
+        "(2) Each manufacturer of wheels shall provide an explanation of its date of manufacture symbol to any person upon request.",
+        "S5. Load Limits for Non-Pneumatic Spare Tires. The highest vehicle maximum load on the tire for the vehicle shall not be greater than the load rating for the non-pneumatic spare tire.",
+        "S6 Labeling Requirements for Non-Pneumatic Spare Tires or Tire Assemblies. Each non-pneumatic tire or, in the case of a non-pneumatic tire assembly in which the non-pneumatic tire is an integral part of the assembly, each non-pneumatic tire assembly shall include, in letters or numerals not less than 4 millimeters high, the information specified in paragraphs S6 (a) and (b). The information shall be permanently molded, stamped, or otherwise permanently marked into or onto the non-pneumatic tire or non-pneumatic tire assembly, or shall appear on a label that is permanently attached to the tire or tire assembly. If a label is used, it shall be subsurface printed, made of material that is resistant to fade, heat, moisture and abrasion, and attached in such a manner that it cannot be removed without destroying or defacing the label on the non-pneumatic tire or tire assembly. The information specified in paragraphs S6 (a) and (b) shall appear on both sides of the non-pneumatic tire or tire assembly, except, in the case of a non-pneumatic tire assembly which has a particular side that must always face outward when mounted on a vehicle, in which case the information specified in paragraphs S6 (a) and (b) shall only be required on the outward facing side. The information shall be positioned on the tire or tire assembly such that it is not placed on the tread or the outermost edge of the tire and is not obstructed by any portion of any non-pneumatic rim or wheel center member designated for use with that tire in this standard or in Standard No. 129.",
+        "(a) FOR TEMPORARY USE ONLY; and",
+        "(b) MAXIMUM 80 KM/H (50 M.P.H.).",
+        "S7. Requirements for Passenger Cars Equipped with Non-Pneumatic Spare Tire Assemblies",
+        "S7.1 Vehicle Placarding Requirements. A placard, permanently affixed to the inside of the vehicle trunk or an equally accessible location adjacent to the non-pneumatic spare tire assembly, shall display the information set forth in S6 in block capitals and numerals not less than 6 millimeters high preceded by the words “IMPORTANT—USE OF SPARE TIRE” in letters not less than 9 millimeters high.",
+        "S7.2 Supplementary Information. The owner's manual of the passenger car shall contain, in writing in the English language and in not less than 10 point type, the following information under the heading “IMPORTANT—USE OF SPARE TIRE”:",
+        "(a) A statement indicating the information related to appropriate use for the non-pneumatic spare tire including at a minimum the information set forth in S6 (a) and (b) and either the information set forth in S4.3(g) or a statement that the information set forth in S4.3(g) is located on the vehicle placard and on the non-pneumatic tire;",
+        "(b) An instruction to drive carefully when the non-pneumatic spare tire is in use, and to install the proper pneumatic tire and rim at the first reasonable opportunity; and",
+        "(c) A statement that operation of the passenger car is not recommended with more than one non-pneumatic spare tire in use at the same time.",
+        "S8. Non-Pneumatic Rims and Wheel Center Members",
+        "S8.1 Non-Pneumatic Rim Requirements. Each non-pneumatic rim that is part of a separable non-pneumatic spare tire assembly shall be constructed to the dimensions of a non-pneumatic rim that is listed pursuant to S4.4 of § 571.129 for use with the non-pneumatic tire, designated by its non-pneumatic tire identification code, with which the vehicle is equipped.",
+        "S8.2 Wheel Center Member Requirements. Each wheel center member that is part of a separable non-pneumatic spare tire assembly shall be constructed to the dimensions of a wheel center member that is listed pursuant to S4.4 of § 571.129 for use with the non-pneumatic tire, designated by its non-pneumatic tire identification code, with which the vehicle is equipped.",
+        "S9. Each motor home and recreation vehicle (RV) trailer must meet the applicable requirements in S9.",
+        "S9.1 On motor homes, the sum of the gross axle weight ratings (GAWR) of all axles on the vehicle must not be less than the gross vehicle weight rating (GVWR).",
+        "S9.2 On RV trailers, the sum of the GAWRs of all axles on the vehicle plus the vehicle manufacturer's recommended tongue weight must not be less than the GVWR. If tongue weight is specified as a range, the minimum value must be used.",
+        "S9.3 Each motor home and RV trailer single stage or final stage manufacturer must affix either a motor home occupant and cargo carrying capacity (OCCC) label (Figure 3) or a RV trailer cargo carrying capacity (CCC) label (Figure 4) to its vehicles that meets the following criteria:",
+        "S9.3.1 The RV load carrying capacity labels (Figures 3 and 4) and the RV supplemental labels (Figures 5 and 6) required by S9.3.3(b) must be legible, visible, moisture resistant, presented in the English language, have a minimum print size of 2.4 millimeters (3/32 inches) high and be printed in black print on a yellow background.",
+        "S9.3.2 The weight value for load carrying capacity on the RV load carrying capacity labels (Figures 3 and 4) must be displayed to the nearest kilogram with conversion to the nearest pound and must be such that the vehicle does not exceed its GVWR when loaded with the stated load carrying capacity. The UVW and the GVWR used to determine the RV's load carrying capacity must reflect the weights and design of the motor home or RV trailer as configured for delivery to the dealer/service facility. If applicable, the weight of full propane tanks must be included in the RV's UVW and the weight of on-board potable water must be treated as cargo.",
+        "S9.3.3 An RV load carrying capacity label (Figures 3 or 4) must be:",
+        "(a) Permanently affixed and must be visibly located on the interior of the forward-most exterior passenger door on the right side of the vehicle or; at the option of the manufacturer,",
+        "(b) A temporary version of the RV load carrying capacity label (Figures 3 or 4) must be visibly located on the interior of the forward-most exterior passenger door on the right side of the vehicle. A permanent motor home or RV trailer supplemental label (Figures 5 or 6) must be permanently affixed within 25 millimeters of the placard specified in S4.3 for motor homes and S4.3.5 for RV trailers.",
+        "S9.3.4 Permanent and temporary motor home OCCC labels must contain the following information in accordance with Figure 3:",
+        "(a) The statement: “MOTOR HOME OCCUPANT AND CARGO CARRYING CAPACITY” in block letters.",
+        "(b) The Vehicle Identification Number (VIN).",
+        "(c) The statement “THE COMBINED WEIGHT OF OCCUPANTS AND CARGO SHOULD NEVER EXCEED: XXX kg or XXX lbs” in block letters with appropriate values included.",
+        "(d) The statement “Safety belt equipped seating capacity: XXX” with the appropriate value included. This is the total number of safety belt equipped seating positions.",
+        "(e) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal) and the tongue weight of a towed trailer counts as cargo” with appropriate values included.",
+        "S9.3.5 Permanent and temporary RV trailer CCC labels must contain the following information in accordance with Figure 4:",
+        "(a) The statement: “RECREATION VEHICLE TRAILER CARGO CARRYING CAPACITY” in block letters.",
+        "(b) The Vehicle Identification Number (VIN).",
+        "(c) The statement “THE WEIGHT OF CARGO SHOULD NEVER EXCEED: XXX kg or XXX lbs” in block letters with appropriate values included.",
+        "(d) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal)” with appropriate values included.",
+        "S9.3.6 For RVs, the vehicle capacity weight values and the seating capacity values (motor homes only) on the placard required by S4.3 or S4.3.5 must agree with the load carrying capacity weight values and the safety belt equipped seating capacity (motor homes only) on the RV load carrying capacity labels (Figures 3 and 4).",
+        "S9.3.7 The permanent motor home supplemental label must contain the following information in accordance with Figure 5:",
+        "(a) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal) and the tongue weight of a towed trailer counts as cargo” with appropriate values included.",
+        "S9.3.8 The permanent RV trailer supplemental label must contain the following information in accordance with Figure 6:",
+        "(a) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal)” with appropriate values included.",
+        "S10. Weight added to vehicles between final vehicle certification and first retail sale of the vehicle.",
+        "S10.1 If weight exceeding the lesser of 1.5 percent of GVWR or 45.4 kg (100 pounds) is added to a vehicle between final vehicle certification and first retail sale of the vehicle, the vehicle capacity weight values on the placard required by S4.3 or S4.3.5 and the load carrying capacity weight values on the RV load carrying capacity labels (Figures 3 and 4) required by S9.3 must be corrected using one or a combination of the following methods:",
+        "(a) Permanently affix load carrying capacity modification labels (Figure 7), which display the amount the load carrying capacity is reduced to the nearest kilogram with conversion to the nearest pound, within 25 millimeters of the original, permanent RV load carrying capacity label (Figure 3 or 4) and the original placard (Figure 1). The load carrying capacity modification labels must be legible, visible, permanent, moisture resistant, presented in the English language, have a minimum print size of 2.4 millimeters (3/32 inches) high and be printed in black print on a yellow background, or",
+        "(b) If the manufacturer selects S9.3.3(b), apply a temporary version of the load carrying capacity modification label (Figure 7) within 25 millimeters of the original, temporary RV load carrying capacity label (Figure 3 or 4) on the interior of the forward-most exterior passenger door on the right side of the vehicle, in addition to applying a permanent version of the same label within 25 mm of the placard required by S4.3 or S4.3.5. Both temporary and permanent versions of the load carrying capacity modification label (Figure 7) may be printed without values and values may be legibly applied to the label with a black, fine point, indelible marker. The label must contain the statements “CAUTION—LOAD CARRYING CAPACITY REDUCED” in block letters and “Modifications to this vehicle have reduced the original load carrying capacity by XXX kg or XXX lbs” in accordance with Figure 7. If two load carrying capacity modification labels are required (one permanent and one temporary), the weight values on each must agree, or",
+        "(c) Modify the original, permanent RV load carrying capacity labels (Figures 3 and 4) and the placard (Figure 1) with correct vehicle capacity weight values. If the manufacturer selects S9.3.3(b), the temporary RV load carrying capacity labels (Figures 3 and 4) must also be modified with correct vehicle capacity weight values. Modification of labels requires a machine printed overlay with printed corrected values or blanks for corrected values that may be entered with a black, fine-point, indelible marker. Crossing out old values and entering corrected values on the original label is not permissible, or",
+        "(d) Replace the original, permanent RV load carrying capacity labels (Figures 3 and 4) and the placard (Figure 1) with the same labels/placard containing correct vehicle capacity weight values. If the manufacturer selects S9.3.3(b), the temporary RV load carrying capacity labels (Figures 3 and 4) must also be replaced with the same labels containing correct vehicle capacity weight values.",
+        "S10.2 Corrected load carrying capacity weight values or the weight amount the load carrying capacity is reduced, must reflect the total weight added between final vehicle certification and first retail sale and must be accurate within one percent of the actual added weight. No action is required if the weight of the vehicle is reduced between final vehicle certification and first retail sale."
+      ],
+      "source": "CFR-2024-title49-vol6.xml",
+      "edition": "2024-10-01"
+    },
+    {
+      "section": "571.138",
+      "title": "Standard No. 138; Tire pressure monitoring systems.",
+      "paragraphs": [
+        "S1 Purpose and scope. This standard specifies performance requirements for tire pressure monitoring systems (TPMSs) to warn drivers of significant under-inflation of tires and the resulting safety problems.",
+        "S2 Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks, and buses that have a gross vehicle weight rating of 4,536 kilograms (10,000 pounds) or less, except those vehicles with dual wheels on an axle, according to the phase-in schedule specified in S7 of this standard.",
+        "S3 Definitions. The following definitions apply to this standard:",
+        "Lightly loaded vehicle weight means unloaded vehicle weight plus the weight of a mass of 180 kg (396 pounds), including test driver and instrumentation.",
+        "Tire pressure monitoring system means a system that detects when one or more of a vehicle's tires is significantly under-inflated and illuminates a low tire pressure warning telltale.",
+        "Vehicle Placard and Tire inflation pressure label mean the sources of information for the vehicle manufacturer's recommended cold tire inflation pressure pursuant to § 571.110 of this Part.",
+        "S4 Requirements.",
+        "S4.1 General. To the extent provided in S7, each vehicle must be equipped with a tire pressure monitoring system that meets the requirements specified in S4 under the test conditions specified in S5 and the test procedures specified in S6 of this standard.",
+        "S4.2 TPMS detection requirements. The tire pressure monitoring system must:",
+        "(a) Illuminate a low tire pressure warning telltale not more than 20 minutes after the inflation pressure in one or more of the vehicle's tires, up to a total of four tires, is equal to or less than either the pressure 25 percent below the vehicle manufacturer's recommended cold inflation pressure, or the pressure specified in the 3rd column of Table 1 of this standard for the corresponding type of tire, whichever is higher;",
+        "(b) Continue to illuminate the low tire pressure warning telltale as long as the pressure in any of the vehicle's tires is equal to or less than the pressure specified in S4.2(a), and the ignition locking system is in the “On” (“Run”) position, whether or not the engine is running, or until manually reset in accordance with the vehicle manufacturer's instructions.",
+        "S4.3 Low tire pressure warning telltale.",
+        "S4.3.1 Each tire pressure monitoring system must include a low tire pressure warning telltale that:",
+        "(a) Is mounted inside the occupant compartment in front of and in clear view of the driver;",
+        "(b) Is identified by one of the symbols shown for the “Low Tire Pressure” Telltale in Table 1 of Standard No. 101 (49 CFR 571.101); and",
+        "(c) Is illuminated under the conditions specified in S4.2.",
+        "S4.3.2 In the case of a telltale that identifies which tire(s) is (are) under-inflated, each tire in the symbol for that telltale must illuminate when the tire it represents is under-inflated to the extent specified in S4.2.",
+        "S4.3.3 (a) Except as provided in paragraph (b) of this section, each low tire pressure warning telltale must illuminate as a check of lamp function either when the ignition locking system is activated to the “On” (“Run”) position when the engine is not running, or when the ignition locking system is in a position between “On” (“Run”) and “Start” that is designated by the manufacturer as a check position.",
+        "(b) The low tire pressure warning telltale need not illuminate when a starter interlock is in operation.",
+        "S4.4 TPMS malfunction.",
+        "(a) The vehicle shall be equipped with a tire pressure monitoring system that includes a telltale that provides a warning to the driver not more than 20 minutes after the occurrence of a malfunction that affects the generation or transmission of control or response signals in the vehicle's tire pressure monitoring system. The vehicle's TPMS malfunction indicator shall meet the requirements of either S4.4(b) or S4.4(c).",
+        "(b) Dedicated TPMS malfunction telltale. The vehicle meets the requirements of S4.4(a) when equipped with a dedicated TPMS malfunction telltale that:",
+        "(1) Is mounted inside the occupant compartment in front of and in clear view of the driver;",
+        "(2) Is identified by the word “TPMS” as described under the “Tire Pressure Monitoring System Malfunction” Telltale in Table 1 of Standard No. 101 (49 CFR 571.101);",
+        "(3) Continues to illuminate the TPMS malfunction telltale under the conditions specified in S4.4(a) for as long as the malfunction exists, whenever the ignition locking system is in the “On” (“Run”) position; and",
+        "(4) (i) Except as provided in paragraph (ii), each dedicated TPMS malfunction telltale must be activated as a check of lamp function either when the ignition locking system is activated to the “On” (“Run”) position when the engine is not running, or when the ignition locking system is in a position between “On” (“Run”) and “Start” that is designated by the manufacturer as a check position.",
+        "(ii) The dedicated TPMS malfunction telltale need not be activated when a starter interlock is in operation.",
+        "(c) Combination low tire pressure/TPMS malfunction telltale. The vehicle meets the requirements of S4.4(a) when equipped with a combined Low Tire Pressure/TPMS malfunction telltale that:",
+        "(1) Meets the requirements of S4.2 and S4.3; and",
+        "(2) Flashes for a period of at least 60 seconds but no longer than 90 seconds upon detection of any condition specified in S4.4(a) after the ignition locking system is activated to the “On” (“Run”) position. After each period of prescribed flashing, the telltale must remain continuously illuminated as long as a malfunction exists and the ignition locking system is in the “On” (“Run”) position. This flashing and illumination sequence must be repeated each time the ignition locking system is placed in the “On” (“Run”) position until the situation causing the malfunction has been corrected. Multiple malfunctions occurring during any ignition cycle may, but are not required to, reinitiate the prescribed flashing sequence.",
+        "S4.5 Written instructions.",
+        "(a) Beginning on September 1, 2006, the owner's manual in each vehicle certified as complying with S4 must provide an image of the Low Tire Pressure Telltale symbol (and an image of the TPMS Malfunction Telltale warning (“TPMS”), if a dedicated telltale is utilized for this function) with the following statement in English:",
+        "(b) The owner's manual may include additional information about the time for the TPMS telltale(s) to extinguish once the low tire pressure condition or the malfunction is corrected. It may also include additional information about the significance of the low tire pressure warning telltale illuminating, a description of corrective action to be undertaken, whether the tire pressure monitoring system functions with the vehicle's spare tire (if provided), and how to use a reset button, if one is provided.",
+        "(c) If a vehicle does not come with an owner's manual, the required information shall be provided in writing to the first purchaser of the vehicle.",
+        "S5 Test conditions.",
+        "S5.1 Ambient temperature. The ambient temperature is between 0 °C (32 °F) and 40 °C (104 °F).",
+        "S5.2 Road test surface. Compliance testing is conducted on any portion of the Southern Loop of the Treadwear Test Course defined in appendix A and Figure 2 of section 575.104 of this chapter. The road surface is dry during testing.",
+        "S5.3 Vehicle conditions.",
+        "S5.3.1 Test weight. The vehicle may be tested at any weight between its lightly loaded vehicle weight and its gross vehicle weight rating (GVWR) without exceeding any of its gross axle weight ratings.",
+        "S5.3.2 Vehicle speed. The vehicle's TPMS is calibrated and tested at speeds between 50 km/h (31.1 mph) and 100 km/h (62.2 mph). For vehicles equipped with cruise control, cruise control is not to be engaged during testing.",
+        "S5.3.3 Rim position. The vehicle rims may be positioned at any wheel position, consistent with any related instructions or limitations in the vehicle owner's manual.",
+        "S5.3.4 Stationary location. The vehicle's tires are shaded from direct sun when the vehicle is parked.",
+        "S5.3.5 Brake pedal application. Driving time shall not accumulate during service brake application.",
+        "S5.3.6 Range of conditions or test parameters. Whenever a range of conditions or test parameters is specified in this standard, the vehicle must meet applicable requirements when tested at any point within the range.",
+        "S5.3.7 Tires. The vehicle is tested with the tires installed on the vehicle at the time of initial vehicle sale, excluding the spare tire (if provided). However, the spare tire may be utilized for TPMS malfunction testing purposes.",
+        "S6 Test procedures.",
+        "(a) Inflate the vehicle's tires to the cold tire inflation pressure(s) provided on the vehicle placard or the tire inflation pressure label.",
+        "(b) With the vehicle stationary and the ignition locking system in the “Lock” or “Off” position, activate the ignition locking system to the “On” (“Run”) position or, where applicable, the appropriate position for the lamp check. The tire pressure monitoring system must perform a check of lamp function for the low tire pressure telltale as specified in paragraph S4.3.3 of this standard. If the vehicle is equipped with a separate TPMS malfunction telltale, the tire pressure monitoring system also must perform a check of lamp function as specified in paragraph S4.4(b)(4) of this standard.",
+        "(c) If applicable, set or reset the tire pressure monitoring system in accordance with the instructions in the vehicle owner's manual.",
+        "(d) System calibration/learning phase.",
+        "(1) Drive the vehicle for up to 15 minutes of cumulative time (not necessarily continuously) along any portion of the test course.",
+        "(2) Reverse direction on the course and drive the vehicle for an additional period of time for a total cumulative time of 20 minutes (including the time in S6(d)(1), and not necessarily continuously).",
+        "(e) Stop the vehicle and deflate any combination of one to four tires until the deflated tire(s) is (are) at 7 kPa (1 psi) below the inflation pressure at which the tire pressure monitoring system is required to illuminate the low tire pressure warning telltale.",
+        "(f) System detection phase.",
+        "(1) Within 5 minutes of reducing the inflation pressure in the tire(s), drive the vehicle for up to 10-15 minutes of cumulative time (not necessarily continuously) along any portion of the test course.",
+        "(2) Reverse direction on the course and drive the vehicle for an additional period of time for a total cumulative time of 20 minutes (including the time in S6(f)(1), and not necessarily continuously).",
+        "(3) The sum of the total cumulative drive time under paragraphs S6(f)(1) and (2) shall be the lesser of 20 minutes or the time at which the low tire pressure telltale illuminates.",
+        "(4) If the low tire pressure telltale did not illuminate, discontinue the test.",
+        "(g) If the low tire pressure telltale illuminated during the procedure in paragraph S6(f), deactivate the ignition locking system to the “Off” or “Lock” position. After a 5-minute period, activate the vehicle's ignition locking system to the “On” (“Run”) position. The telltale must illuminate and remain illuminated as long as the ignition locking system is in the “On” (“Run”) position.",
+        "(h) Keep the vehicle stationary for a period of up to one hour with the engine off.",
+        "(i) Inflate all of the vehicle's tires to the same inflation pressure used in paragraph S6(a). If the vehicle's tire pressure monitoring system has a manual reset feature, reset the system in accordance with the instructions specified in the vehicle owner's manual. Determine whether the telltale has extinguished. If necessary, drive the vehicle until the telltale has been extinguished.",
+        "(j) The test may be repeated, using the test procedures in paragraphs S6(a)-(b) and S6(d)-(i), with any one, two, three, or four of the tires on the vehicle under-inflated.",
+        "(k) Simulate one TPMS malfunction by disconnecting the power source to any TPMS component, disconnecting any electrical connection between TPMS components, or installing a tire or wheel on the vehicle that is incompatible with the TPMS. When simulating a TPMS malfunction, the electrical connections for the telltale lamps are not to be disconnected.",
+        "(l) TPMS malfunction detection.",
+        "(1) Drive the vehicle for up to 15 minutes of cumulative time (not necessarily continuously) along any portion of the test course.",
+        "(2) Reverse direction on the course and drive the vehicle for an additional period of time for a total cumulative time of 20 minutes (including the time in S6(l)(1), and not necessarily continuously).",
+        "(3) The sum of the total cumulative drive time under paragraphs S6(l)(1) and (2) shall be the lesser of 20 minutes or the time at which the TPMS malfunction telltale illuminates.",
+        "(4) If the TPMS malfunction indicator did not illuminate in accordance with paragraph S4.4, as required, discontinue the test.",
+        "(m) If the TPMS malfunction indicator illuminated during the procedure in paragraph S6(l), deactivate the ignition locking system to the “Off” or “Lock” position. After a 5-minute period, activate the vehicle's ignition locking system to the “On” (“Run”) position. The TPMS malfunction indicator must again signal a malfunction and remain illuminated as long as the ignition locking system is in the “On” (“Run”) position.",
+        "(n) Restore the TPMS to normal operation. If necessary, drive the vehicle until the telltale has extinguished.",
+        "(o) The test may be repeated using the test procedures in paragraphs S6(k)-(n), with each such test limited to simulation of a single malfunction.",
+        "S7 Phase-in schedule.",
+        "S7.1 Vehicles manufactured on or after October 5, 2005, and before September 1, 2006. For vehicles manufactured on or after October 5, 2005, and before September 1, 2006, the number of vehicles complying with this standard (except for the provisions of S4.4 unless the manufacturer elects to also certify to those provisions) must not be less than 20 percent of:",
+        "(a) The manufacturer's average annual production of vehicles manufactured on or after September 1, 2002, and before October 5, 2005; or",
+        "(b) The manufacturer's production on or after October 5, 2005, and before September 1, 2006.",
+        "S7.2 Vehicles manufactured on or after September 1, 2006, and before September 1, 2007. For vehicles manufactured on or after September 1, 2006, and before September 1, 2007, the number of vehicles complying with this standard (except for the provisions of S4.4 unless the manufacturer elects to also certify to those provisions) must not be less than 70 percent of:",
+        "(a) The manufacturer's average annual production of vehicles manufactured on or after September 1, 2003, and before September 1, 2006; or",
+        "(b) The manufacturer's production on or after September 1, 2006, and before September 1, 2007.",
+        "S7.3 Vehicles manufactured on or after September 1, 2007. Except as provided in S7.7, all vehicles manufactured on or after September 1, 2007 must comply with all requirements of this standard.",
+        "S7.4 Calculation of complying vehicles.",
+        "(a) Carry-Forward Credits. For purposes of complying with S7.1, a manufacturer may count a vehicle if it is certified as complying with this standard and is manufactured on or after April 8, 2005, but before September 1, 2006.",
+        "(b) For purposes of complying with S7.2, a manufacturer may count a vehicle if it:",
+        "(1) (i) Is certified as complying with this standard and is manufactured on or after April 8, 2005, but before September 1, 2007; and",
+        "(ii) Is not counted toward compliance with S7.1; or",
+        "(2) Is manufactured on or after September 1, 2006, but before September 1, 2007.",
+        "(c) Carry-Backward Credits. At the vehicle manufacturer's option, for purposes of complying with S7.1, a manufacturer may count a vehicle it plans to manufacture and to certify as complying with this standard that will be produced on or after September 1, 2006 but before September 1, 2007. However, a vehicle counted toward compliance with S7.1 may not be counted toward compliance with S7.2. If the vehicle manufacturer decides to exercise the option for carry-backward credits, the manufacturer must indicate this in its report for the production period corresponding to S7.1 filed pursuant to 49 CFR 585.66. The vehicles are counted in fulfillment of the requirements of S7.1, subject to actually being produced in compliance with this standard during the specified time period and not being counted toward the requirements of S7.2.",
+        "S7.5 Vehicles produced by more than one manufacturer.",
+        "S7.5.1 For the purpose of calculating average annual production of vehicles for each manufacturer and the number of vehicles manufactured by each manufacturer under S7.1 through S7.3, a vehicle produced by more than one manufacturer must be attributed to a single manufacturer as follows, subject to S7.5.2:",
+        "(a) A vehicle that is imported must be attributed to the importer.",
+        "(b) A vehicle manufactured in the United States by more than one manufacturer, one of which also markets the vehicle, must be attributed to the manufacturer that markets the vehicle.",
+        "S7.5.2 A vehicle produced by more than one manufacturer must be attributed to any one of the vehicle's manufacturers specified by an express written contract, reported to the National Highway Traffic Safety Administration under 49 CFR part 585, between the manufacturer so specified and the manufacturer to which the vehicle would otherwise be attributed under S7.5.1.",
+        "S7.6 Small volume manufacturers. Vehicles manufactured by a manufacturer that produces fewer than 5,000 vehicles for sale in the United States during the period of September 1, 2005 to August 31, 2006, or the period from September 1, 2006 to August 31, 2007, are not subject to the corresponding requirements of S7.1, S7.2, and S7.4.",
+        "S7.7 Final-stage manufacturers and alterers. Vehicles that are manufactured in two or more stages or that are altered (within the meaning of 49 CFR 567.7) after having previously been certified in accordance with part 567 of this chapter are not subject to the requirements of S7.1 through S7.4. Instead, vehicles that are manufactured in two or more stages or that are altered must comply with this standard beginning on September 1, 2008."
+      ],
+      "source": "CFR-2024-title49-vol6.xml",
+      "edition": "2024-10-01"
+    },
+    {
+      "section": "571.110",
+      "title": "Tire selection and rims and motor home/recreation vehicle trailer load carrying capacity information for motor vehicles with a GVWR of 4,536 kilograms (10,000 pounds) or less.",
+      "paragraphs": [
+        "S1. Purpose and scope. This standard specifies requirements for tire selection to prevent tire overloading and for motor home/recreation vehicle trailer load carrying capacity information.",
+        "S2. Application. This standard applies to motor vehicles with a gross vehicle weight rating (GVWR) of 4,536 kilograms (10,000 pounds) or less, except for motorcycles, and to non-pneumatic spare tire assemblies for those vehicles.",
+        "S3. Definitions.",
+        "Accessory weight means the combined weight (in excess of those standard items which may be replaced) of automatic transmission, power steering, power brakes, power windows, power seats, radio, and heater, to the extent that these items are available as factory-installed equipment (whether installed or not).",
+        "Curb weight means the weight of a motor vehicle with standard equipment including the maximum capacity of fuel, oil, and coolant, and, if so equipped, air conditioning and additional weight optional engine.",
+        "Maximum loaded vehicle weight means the sum of—",
+        "(a) Curb weight;",
+        "(b) Accessory weight;",
+        "(c) Vehicle capacity weight; and",
+        "(d) Production options weight.",
+        "Light truck (LT) tire means a tire designated by its manufacturer as primarily intended for use on lightweight trucks or multipurpose passenger vehicles.",
+        "Non-pneumatic rim is used as defined in § 571.129.",
+        "Non-pneumatic spare tire assembly means a non-pneumatic tire assembly intended for temporary use in place of one of the pneumatic tires and rims that are fitted to a passenger car in compliance with the requirements of this standard.",
+        "Non-pneumatic tire and non-pneumatic tire assembly are used as defined in § 571.129.",
+        "Normal occupant weight means 68 kilograms times the number of occupants specified in the second column of Table I.",
+        "Occupant distribution means distribution of occupants in a vehicle as specified in the third column of Table I.",
+        "Passenger car tire means a tire intended for use on passenger cars, multipurpose passenger vehicles, and trucks, that have a gross vehicle weight rating (GVWR) of 10,000 pounds or less.",
+        "Production options weight means the combined weight of those installed regular production options weighing over 2.3 kilograms in excess of those standard items which they replace, not previously considered in curb weight or accessory weight, including heavy duty brakes, ride levelers, roof rack, heavy duty battery, and special trim.",
+        "Rim is used as defined in § 571.109.",
+        "Rim diameter means nominal diameter of the bead seat.",
+        "Rim size designation means rim diameter and width.",
+        "Rim type designation means the industry of manufacturer's designation for a rim by style or code.",
+        "Rim width means nominal distance between rim flanges.",
+        "Vehicle capacity weight means the rated cargo and luggage load plus 68 kilograms times the vehicle's designated seating capacity.",
+        "Vehicle maximum load on the tire means that load on an individual tire that is determined by distributing to each axle its share of the maximum loaded vehicle weight and dividing by two.",
+        "Vehicle normal load on the tire means that load on an individual tire that is determined by distributing to each axle its share of the curb weight, accessory weight, and normal occupant weight (distributed in accordance with Table I) and dividing by 2.",
+        "Wheel center member is used as defined in § 571.129.",
+        "S4. Requirements.",
+        "S4.1 General (a) Subject to the exceptions set forth in S4.1(b), vehicles shall be equipped with tires that meet the requirements of § 571.139.",
+        "(b) Notwithstanding the requirement in S4.1(a),",
+        "(1) Passenger cars may be equipped with pneumatic T-type temporary spare tire assemblies that meet the requirements of § 571.109 or non-pneumatic spare tire assemblies that meet the requirements of § 571.129 and S6 and S8 of this standard. Passenger cars equipped with a non-pneumatic spare tire assembly shall also meet the requirements of S4.3(e), S5, and S7 of this standard.",
+        "(2) Trailers may be equipped with ST tires, FI tires, or tires with a rim diameter code of 12 or below that meet the requirements of § 571.119.",
+        "S4.2 Tire load limits.",
+        "S4.2.1 Tire load limits for passenger cars.",
+        "S4.2.1.1 The vehicle maximum load on the tire shall not be greater than the applicable maximum load rating as marked on the sidewall of the tire.",
+        "S4.2.1.2 The vehicle normal load on the tire shall not be greater than 94 percent of the load rating at the vehicle manufacturer's recommended cold inflation pressure for that tire.",
+        "S4.2.2 Tire load limits for multipurpose passenger vehicles, trucks, buses, and trailers.",
+        "S4.2.2.1 Except as provided in S4.2.2.2, the sum of the maximum load ratings of the tires fitted to an axle shall not be less than the GAWR of the axle system as specified on the vehicle's certification label required by 49 CFR part 567. If the certification label shows more than one GAWR for the axle system, the sum shall be not less than the GAWR corresponding to the size designation of the tires fitted to the axle.",
+        "S4.2.2.2 When passenger car tires are installed on an MPV, truck, bus, or trailer, each tire's load rating is reduced by dividing it by 1.10 before determining, under S4.2.2.1, the sum of the maximum load ratings of the tires fitted to an axle.",
+        "S4.2.2.3 (a) For vehicles, except trailers with no designated seating positions, equipped with passenger car tires, the vehicle normal load on the tire shall be no greater than 94 percent of the derated load rating at the vehicle manufacturer's recommended cold inflation pressure for that tire.",
+        "(b) For vehicles, except trailers with no designated seating positions, equipped with LT tires, the vehicle normal load on the tire shall be no greater than 94 percent of the load rating at the vehicle manufacturer's recommended cold inflation pressure for that tire.",
+        "S4.3 Placard. Each vehicle, except for a trailer or incomplete vehicle, shall show the information specified in S4.3 (a) through (g), and may show, at the manufacturer's option, the information specified in S4.3 (h) and (i), on a placard permanently affixed to the driver's side B-pillar. In each vehicle without a driver's side B-pillar and with two doors on the driver's side of the vehicle opening in opposite directions, the placard shall be affixed on the forward edge of the rear side door. If the above locations do not permit the affixing of a placard that is legible, visible and prominent, the placard shall be permanently affixed to the rear edge of the driver's side door. If this location does not permit the affixing of a placard that is legible, visible and prominent, the placard shall be affixed to the inward facing surface of the vehicle next to the driver's seating position. This information shall be in the English language and conform in color and format, not including the border surrounding the entire placard, as shown in the example set forth in Figure 1 in this standard. At the manufacturer's option, the information specified in S4.3 (c), (d), and, as appropriate, (h) and (i) may be shown, alternatively to being shown on the placard, on a tire inflation pressure label which must conform in color and format, not including the border surrounding the entire label, as shown in the example set forth in Figure 2 in this standard. The label shall be permanently affixed and proximate to the placard required by this paragraph. The information specified in S4.3 (e) shall be shown on both the vehicle placard and on the tire inflation pressure label (if such a label is affixed to provide the information specified in S4.3 (c), (d), and, as appropriate, (h) and (i)) may be shown in the format and color scheme set forth in Figures 1 and 2. If the vehicle is a motor home and is equipped with a propane supply, the weight of full propane tanks must be included in the vehicle's unloaded vehicle weight. If the vehicle is a motor home and is equipped with an on-board potable water supply, the weight of such on-board water must be treated as cargo.",
+        "(a) Vehicle capacity weight expressed as “The combined weight of occupants and cargo should never exceed XXX kilograms or XXX pounds”;",
+        "(b) Designated seated capacity (expressed in terms of total number of occupants and number of occupants for each front and rear seat location);",
+        "(c) Vehicle manufacturer's recommended cold tire inflation pressure for front, rear and spare tires, subject to the limitations of S4.3.4. For full size spare tires, the statement “see above” may, at the manufacturer's option replace manufacturer's recommended cold tire inflation pressure. If no spare tire is provided, the word “none” must replace the manufacturer's recommended cold tire inflation pressure.",
+        "(d) Tire size designation, indicated by the headings “size” or “original tire size” or “original size,” and “spare tire” or “spare,” for the tires installed at the time of the first purchase for purposes other than resale. For full size spare tires, the statement “see above” may, at the manufacturer's option replace the tire size designation. If no spare tire is provided, the word “none” must replace the tire size designation;",
+        "(e) On the vehicle placard, “Tire and Loading Information and, on the tire inflation pressure label, “Tire Information”;",
+        "(f) “See Owner's Manual for Additional Information”;",
+        "(g) For a vehicle equipped with a non-pneumatic spare tire assembly, the tire identification code with which that assembly is labeled pursuant to the requirements of S4.3(a) of 571.129, New Non-Pneumatic Tires for Passenger Cars;",
+        "(h) At the manufacturer's option, identifying information provided in any alphanumeric and or barcode form, located vertically, along the right edge or the left edge of the placard or the label, or horizontally, along the bottom edge of the placard or the label; and",
+        "(i) At the manufacturer's option, the load range identification symbol, load index, and speed rating, located immediately to the right of the tire size designation listed in accordance with S4.3(d) above.",
+        "S4.3.1 Requirements for vehicles manufactured in two or more stages. A placard or placard and label shall be affixed to the completed vehicle by the final-stage manufacturer in accordance with S4.3 and with the vehicle capacity weight and seating designations as finally manufactured.",
+        "S4.3.2 Requirements for altered vehicles. Except as provided in S10, a new placard or placard and label shall be affixed, so as to obscure the original placard, to an altered vehicle that has previously been certified in accordance with § 567.4 or § 567.5, other than by the addition, substitution, or removal of readily attachable components such as mirrors or tire and rim assemblies, or minor finishing operations such as painting, or who alters the vehicle in such a manner that its stated weight ratings are no longer valid, before the first purchase of the vehicle in good faith for purposes other than resale, containing accurate information for the altered vehicle, in accordance with S4.3.",
+        "S4.3.3 Additional labeling information for vehicles other than passenger cars. Each vehicle shall show the size designation and, if applicable, the type designation of rims (not necessarily those on the vehicle) appropriate for the tire appropriate for use on that vehicle, including the tire installed as original equipment on the vehicle by the vehicle manufacturer, after each GAWR listed on the certification label required by § 567.4 or § 567.5 of this chapter. This information shall be in the English language, lettered in block capitals and numerals not less than 2.4 millimeters high and in the following format:",
+        "S4.3.4 No inflation pressure other than the maximum permissible inflation pressure may be shown on the placard and, if any, tire inflation pressure label unless—",
+        "(a) It is less than the maximum permissible inflation pressure;",
+        "(b) It is appropriate for the load limits as calculated in accordance with S4.2; and",
+        "(c) The tire load rating specified in a submission by an individual manufacturer, pursuant to S4.1.1(a) of § 571.139 or contained in one of the publications described in S4.1.1(b) of § 571.139, for the tire size at that inflation pressure is not less than the vehicle maximum load and the vehicle normal load on the tire for those vehicle loading conditions.",
+        "S4.3.5 Requirements for trailers. Each trailer, except for an incomplete vehicle, must show the information specified in S4.3 (c) through (g), and may show the information specified in S4.3 (h) and (i), on a placard permanently affixed proximate to the certification label specified in 49 CFR part 567. Additionally, each trailer must on its placard contain a cargo capacity statement expressed as “The weight of cargo should never exceed XXX kilograms or XXX pounds” in the same location on the placard specified for the “vehicle capacity weight” statement required by this standard. At the manufacturer's option, the information specified in S4.3 (c), (d), (h) and (i) may be shown, alternatively, on a tire inflation pressure label, and conform in color and format, not including the border surrounding the entire label, as specified in the example set forth in Figure 2 in this standard. The label shall be permanently affixed and proximate to the placard required by this paragraph. The information specified in S4.3 (e) shall be shown on both the vehicle placard and on the tire inflation pressure label (if such a label is affixed to provide the information specified in S4.3 (c), (d), (h) and (i)) in the format and color scheme set forth in Figures 1 and 2. If the vehicle is a recreation vehicle trailer and is equipped with a propane supply, the weight of full propane tanks must be included in the vehicle's unloaded vehicle weight. If the vehicle is a recreation vehicle trailer and is equipped with an on-board potable water supply, the weight of such on-board water must be treated as cargo.",
+        "S4.4 Rims.",
+        "S4.4.1 Requirements. Each rim shall:",
+        "(a) Be constructed to the dimensions of a rim that is listed by the manufacturer of the tires as suitable for use with those tires, in accordance with S4 of § 571.139.",
+        "(b) Except for trailers, in the event of rapid loss of inflation pressure with the vehicle traveling in a straight line at a speed of 97 km/h (60 mph), retain the deflated tire until the vehicle can be stopped with a controlled braking application.",
+        "S4.4.2. Rim markings for vehicles other than passenger cars. Each rim or, at the option of the manufacturer in the case of a single-piece wheel, each wheel disc shall be marked with the information listed in S4.4.2 (a) through (e), in lettering not less than 3 millimeters in height, impressed to a depth or, at the option of the manufacturer, embossed to a height of not less than 0.125 millimeters. The information listed in S4.4.2 (a) through (c) shall appear on the outward side. In the case of rims of multi piece construction, the information listed in S4.4.2 (a) through (e) shall appear on the rim base and the information listed in S4.4.2 (b) and (d) shall also appear on each other part of the rim.",
+        "(a) A designation that indicates the source of the rim's published nominal dimensions, as follows:",
+        "(1) “T” indicates The Tire and Rim Association.",
+        "(2) “E” indicates The European Tyre and Rim Technical Organization.",
+        "(3) “J” indicates Japan Automobile Tire Manufacturers” Association, Inc.",
+        "(4) “L” indicates ABPA (Brazil), a.k.a. Associacao Latino Americana De Pneus E Aros.",
+        "(5) “F” indicates Tire and Rim Engineering Data Committee of South Africa (Tredco).",
+        "(6) “S” indicates Scandinavian Tire and Rim Organization (STRO).",
+        "(7) “A” indicates The Tyre and Rim Association of Australia.",
+        "(8) “I” indicates Indian Tyre Technical Advisory Committee (ITTAC).",
+        "(9) “R” indicates Argentine Institute of Rationalization of Materials, a.k.a. Instituto Argentino de Racionalización de Materiales, (ARAM).",
+        "(10) “N” indicates an independent listing pursuant to S4.1 of § 571.139 or S5.1(a) of § 571.119.",
+        "(b) The rim size designation, and in case of multipiece rims, the rim type designation. For example: 20 × 5.50, or 20 × 5.5.",
+        "(c) The symbol DOT, constituting a certification by the manufacturer of the rim that the rim complies with all applicable Federal motor vehicle safety standards.",
+        "(d) A designation that identifies the manufacturer of the rim by name, trademark, or symbol.",
+        "(e) The month, day and year or the month and year of manufacture, expressed either numerically or by use of a symbol, at the option of the manufacturer. For example: “September 4, 2001” may be expressed numerically as: “90401”, “904, 01” or “01, 904”; “September 2001” may be expressed as: “901”, “9, 01” or “01, 9”.",
+        "(1) Any manufacturer that elects to express the date of manufacture by means of a symbol shall notify NHTSA in writing of the full names and addresses of all manufacturers and brand name owners utilizing that symbol and the name and address of the trademark owner of that symbol, if any. The notification shall describe in narrative form and in detail how the month, day, and year or the month and year are depicted by the symbol. Such description shall include an actual size graphic depiction of the symbol, showing and/or explaining the interrelationship of the component parts of the symbol as they will appear on the rim or single piece wheel disc, including dimensional specifications, and where the symbol will be located on the rim or single piece wheel disc. The notification shall be received by NHTSA not less than 60 calendar days before the first use of the symbol. The notification shall be mailed to National Highway Traffic Safety Administration, West Building, 1200 New Jersey Ave. SE, Washington, DC 20590. All information provided to NHTSA under this paragraph will be placed in the public docket.",
+        "(2) Each manufacturer of wheels shall provide an explanation of its date of manufacture symbol to any person upon request.",
+        "S5. Load Limits for Non-Pneumatic Spare Tires. The highest vehicle maximum load on the tire for the vehicle shall not be greater than the load rating for the non-pneumatic spare tire.",
+        "S6 Labeling Requirements for Non-Pneumatic Spare Tires or Tire Assemblies. Each non-pneumatic tire or, in the case of a non-pneumatic tire assembly in which the non-pneumatic tire is an integral part of the assembly, each non-pneumatic tire assembly shall include, in letters or numerals not less than 4 millimeters high, the information specified in paragraphs S6 (a) and (b). The information shall be permanently molded, stamped, or otherwise permanently marked into or onto the non-pneumatic tire or non-pneumatic tire assembly, or shall appear on a label that is permanently attached to the tire or tire assembly. If a label is used, it shall be subsurface printed, made of material that is resistant to fade, heat, moisture and abrasion, and attached in such a manner that it cannot be removed without destroying or defacing the label on the non-pneumatic tire or tire assembly. The information specified in paragraphs S6 (a) and (b) shall appear on both sides of the non-pneumatic tire or tire assembly, except, in the case of a non-pneumatic tire assembly which has a particular side that must always face outward when mounted on a vehicle, in which case the information specified in paragraphs S6 (a) and (b) shall only be required on the outward facing side. The information shall be positioned on the tire or tire assembly such that it is not placed on the tread or the outermost edge of the tire and is not obstructed by any portion of any non-pneumatic rim or wheel center member designated for use with that tire in this standard or in Standard No. 129.",
+        "(a) FOR TEMPORARY USE ONLY; and",
+        "(b) MAXIMUM 80 KM/H (50 M.P.H.).",
+        "S7. Requirements for Passenger Cars Equipped with Non-Pneumatic Spare Tire Assemblies",
+        "S7.1 Vehicle Placarding Requirements. A placard, permanently affixed to the inside of the vehicle trunk or an equally accessible location adjacent to the non-pneumatic spare tire assembly, shall display the information set forth in S6 in block capitals and numerals not less than 6 millimeters high preceded by the words “IMPORTANT—USE OF SPARE TIRE” in letters not less than 9 millimeters high.",
+        "S7.2 Supplementary Information. The owner's manual of the passenger car shall contain, in writing in the English language and in not less than 10 point type, the following information under the heading “IMPORTANT—USE OF SPARE TIRE”:",
+        "(a) A statement indicating the information related to appropriate use for the non-pneumatic spare tire including at a minimum the information set forth in S6 (a) and (b) and either the information set forth in S4.3(g) or a statement that the information set forth in S4.3(g) is located on the vehicle placard and on the non-pneumatic tire;",
+        "(b) An instruction to drive carefully when the non-pneumatic spare tire is in use, and to install the proper pneumatic tire and rim at the first reasonable opportunity; and",
+        "(c) A statement that operation of the passenger car is not recommended with more than one non-pneumatic spare tire in use at the same time.",
+        "S8. Non-Pneumatic Rims and Wheel Center Members",
+        "S8.1 Non-Pneumatic Rim Requirements. Each non-pneumatic rim that is part of a separable non-pneumatic spare tire assembly shall be constructed to the dimensions of a non-pneumatic rim that is listed pursuant to S4.4 of § 571.129 for use with the non-pneumatic tire, designated by its non-pneumatic tire identification code, with which the vehicle is equipped.",
+        "S8.2 Wheel Center Member Requirements. Each wheel center member that is part of a separable non-pneumatic spare tire assembly shall be constructed to the dimensions of a wheel center member that is listed pursuant to S4.4 of § 571.129 for use with the non-pneumatic tire, designated by its non-pneumatic tire identification code, with which the vehicle is equipped.",
+        "S9. Each motor home and recreation vehicle (RV) trailer must meet the applicable requirements in S9.",
+        "S9.1 On motor homes, the sum of the gross axle weight ratings (GAWR) of all axles on the vehicle must not be less than the gross vehicle weight rating (GVWR).",
+        "S9.2 On RV trailers, the sum of the GAWRs of all axles on the vehicle plus the vehicle manufacturer's recommended tongue weight must not be less than the GVWR. If tongue weight is specified as a range, the minimum value must be used.",
+        "S9.3 Each motor home and RV trailer single stage or final stage manufacturer must affix either a motor home occupant and cargo carrying capacity (OCCC) label (Figure 3) or a RV trailer cargo carrying capacity (CCC) label (Figure 4) to its vehicles that meets the following criteria:",
+        "S9.3.1 The RV load carrying capacity labels (Figures 3 and 4) and the RV supplemental labels (Figures 5 and 6) required by S9.3.3(b) must be legible, visible, moisture resistant, presented in the English language, have a minimum print size of 2.4 millimeters (3/32 inches) high and be printed in black print on a yellow background.",
+        "S9.3.2 The weight value for load carrying capacity on the RV load carrying capacity labels (Figures 3 and 4) must be displayed to the nearest kilogram with conversion to the nearest pound and must be such that the vehicle does not exceed its GVWR when loaded with the stated load carrying capacity. The UVW and the GVWR used to determine the RV's load carrying capacity must reflect the weights and design of the motor home or RV trailer as configured for delivery to the dealer/service facility. If applicable, the weight of full propane tanks must be included in the RV's UVW and the weight of on-board potable water must be treated as cargo.",
+        "S9.3.3 An RV load carrying capacity label (Figures 3 or 4) must be:",
+        "(a) Permanently affixed and must be visibly located on the interior of the forward-most exterior passenger door on the right side of the vehicle or; at the option of the manufacturer,",
+        "(b) A temporary version of the RV load carrying capacity label (Figures 3 or 4) must be visibly located on the interior of the forward-most exterior passenger door on the right side of the vehicle. A permanent motor home or RV trailer supplemental label (Figures 5 or 6) must be permanently affixed within 25 millimeters of the placard specified in S4.3 for motor homes and S4.3.5 for RV trailers.",
+        "S9.3.4 Permanent and temporary motor home OCCC labels must contain the following information in accordance with Figure 3:",
+        "(a) The statement: “MOTOR HOME OCCUPANT AND CARGO CARRYING CAPACITY” in block letters.",
+        "(b) The Vehicle Identification Number (VIN).",
+        "(c) The statement “THE COMBINED WEIGHT OF OCCUPANTS AND CARGO SHOULD NEVER EXCEED: XXX kg or XXX lbs” in block letters with appropriate values included.",
+        "(d) The statement “Safety belt equipped seating capacity: XXX” with the appropriate value included. This is the total number of safety belt equipped seating positions.",
+        "(e) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal) and the tongue weight of a towed trailer counts as cargo” with appropriate values included.",
+        "S9.3.5 Permanent and temporary RV trailer CCC labels must contain the following information in accordance with Figure 4:",
+        "(a) The statement: “RECREATION VEHICLE TRAILER CARGO CARRYING CAPACITY” in block letters.",
+        "(b) The Vehicle Identification Number (VIN).",
+        "(c) The statement “THE WEIGHT OF CARGO SHOULD NEVER EXCEED: XXX kg or XXX lbs” in block letters with appropriate values included.",
+        "(d) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal)” with appropriate values included.",
+        "S9.3.6 For RVs, the vehicle capacity weight values and the seating capacity values (motor homes only) on the placard required by S4.3 or S4.3.5 must agree with the load carrying capacity weight values and the safety belt equipped seating capacity (motor homes only) on the RV load carrying capacity labels (Figures 3 and 4).",
+        "S9.3.7 The permanent motor home supplemental label must contain the following information in accordance with Figure 5:",
+        "(a) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal) and the tongue weight of a towed trailer counts as cargo” with appropriate values included.",
+        "S9.3.8 The permanent RV trailer supplemental label must contain the following information in accordance with Figure 6:",
+        "(a) The statement “CAUTION: A full load of water equals XXX kg or XXX lbs of cargo @ 1 kg/L (8.3 lb/gal)” with appropriate values included.",
+        "S10. Weight added to vehicles between final vehicle certification and first retail sale of the vehicle.",
+        "S10.1 If weight exceeding the lesser of 1.5 percent of GVWR or 45.4 kg (100 pounds) is added to a vehicle between final vehicle certification and first retail sale of the vehicle, the vehicle capacity weight values on the placard required by S4.3 or S4.3.5 and the load carrying capacity weight values on the RV load carrying capacity labels (Figures 3 and 4) required by S9.3 must be corrected using one or a combination of the following methods:",
+        "(a) Permanently affix load carrying capacity modification labels (Figure 7), which display the amount the load carrying capacity is reduced to the nearest kilogram with conversion to the nearest pound, within 25 millimeters of the original, permanent RV load carrying capacity label (Figure 3 or 4) and the original placard (Figure 1). The load carrying capacity modification labels must be legible, visible, permanent, moisture resistant, presented in the English language, have a minimum print size of 2.4 millimeters (3/32 inches) high and be printed in black print on a yellow background, or",
+        "(b) If the manufacturer selects S9.3.3(b), apply a temporary version of the load carrying capacity modification label (Figure 7) within 25 millimeters of the original, temporary RV load carrying capacity label (Figure 3 or 4) on the interior of the forward-most exterior passenger door on the right side of the vehicle, in addition to applying a permanent version of the same label within 25 mm of the placard required by S4.3 or S4.3.5. Both temporary and permanent versions of the load carrying capacity modification label (Figure 7) may be printed without values and values may be legibly applied to the label with a black, fine point, indelible marker. The label must contain the statements “CAUTION—LOAD CARRYING CAPACITY REDUCED” in block letters and “Modifications to this vehicle have reduced the original load carrying capacity by XXX kg or XXX lbs” in accordance with Figure 7. If two load carrying capacity modification labels are required (one permanent and one temporary), the weight values on each must agree, or",
+        "(c) Modify the original, permanent RV load carrying capacity labels (Figures 3 and 4) and the placard (Figure 1) with correct vehicle capacity weight values. If the manufacturer selects S9.3.3(b), the temporary RV load carrying capacity labels (Figures 3 and 4) must also be modified with correct vehicle capacity weight values. Modification of labels requires a machine printed overlay with printed corrected values or blanks for corrected values that may be entered with a black, fine-point, indelible marker. Crossing out old values and entering corrected values on the original label is not permissible, or",
+        "(d) Replace the original, permanent RV load carrying capacity labels (Figures 3 and 4) and the placard (Figure 1) with the same labels/placard containing correct vehicle capacity weight values. If the manufacturer selects S9.3.3(b), the temporary RV load carrying capacity labels (Figures 3 and 4) must also be replaced with the same labels containing correct vehicle capacity weight values.",
+        "S10.2 Corrected load carrying capacity weight values or the weight amount the load carrying capacity is reduced, must reflect the total weight added between final vehicle certification and first retail sale and must be accurate within one percent of the actual added weight. No action is required if the weight of the vehicle is reduced between final vehicle certification and first retail sale."
+      ],
+      "source": "CFR-2025-title49-vol6.xml",
+      "edition": "2025-10-01"
+    },
+    {
+      "section": "571.138",
+      "title": "Standard No. 138; Tire pressure monitoring systems.",
+      "paragraphs": [
+        "S1 Purpose and scope. This standard specifies performance requirements for tire pressure monitoring systems (TPMSs) to warn drivers of significant under-inflation of tires and the resulting safety problems.",
+        "S2 Application. This standard applies to passenger cars, multipurpose passenger vehicles, trucks, and buses that have a gross vehicle weight rating of 4,536 kilograms (10,000 pounds) or less, except those vehicles with dual wheels on an axle, according to the phase-in schedule specified in S7 of this standard.",
+        "S3 Definitions. The following definitions apply to this standard:",
+        "Lightly loaded vehicle weight means unloaded vehicle weight plus the weight of a mass of 180 kg (396 pounds), including test driver and instrumentation.",
+        "Tire pressure monitoring system means a system that detects when one or more of a vehicle's tires is significantly under-inflated and illuminates a low tire pressure warning telltale.",
+        "Vehicle Placard and Tire inflation pressure label mean the sources of information for the vehicle manufacturer's recommended cold tire inflation pressure pursuant to § 571.110 of this Part.",
+        "S4 Requirements.",
+        "S4.1 General. To the extent provided in S7, each vehicle must be equipped with a tire pressure monitoring system that meets the requirements specified in S4 under the test conditions specified in S5 and the test procedures specified in S6 of this standard.",
+        "S4.2 TPMS detection requirements. The tire pressure monitoring system must:",
+        "(a) Illuminate a low tire pressure warning telltale not more than 20 minutes after the inflation pressure in one or more of the vehicle's tires, up to a total of four tires, is equal to or less than either the pressure 25 percent below the vehicle manufacturer's recommended cold inflation pressure, or the pressure specified in the 3rd column of Table 1 of this standard for the corresponding type of tire, whichever is higher;",
+        "(b) Continue to illuminate the low tire pressure warning telltale as long as the pressure in any of the vehicle's tires is equal to or less than the pressure specified in S4.2(a), and the ignition locking system is in the “On” (“Run”) position, whether or not the engine is running, or until manually reset in accordance with the vehicle manufacturer's instructions.",
+        "S4.3 Low tire pressure warning telltale.",
+        "S4.3.1 Each tire pressure monitoring system must include a low tire pressure warning telltale that:",
+        "(a) Is mounted inside the occupant compartment in front of and in clear view of the driver;",
+        "(b) Is identified by one of the symbols shown for the “Low Tire Pressure” Telltale in Table 1 of Standard No. 101 (49 CFR 571.101); and",
+        "(c) Is illuminated under the conditions specified in S4.2.",
+        "S4.3.2 In the case of a telltale that identifies which tire(s) is (are) under-inflated, each tire in the symbol for that telltale must illuminate when the tire it represents is under-inflated to the extent specified in S4.2.",
+        "S4.3.3 (a) Except as provided in paragraph (b) of this section, each low tire pressure warning telltale must illuminate as a check of lamp function either when the ignition locking system is activated to the “On” (“Run”) position when the engine is not running, or when the ignition locking system is in a position between “On” (“Run”) and “Start” that is designated by the manufacturer as a check position.",
+        "(b) The low tire pressure warning telltale need not illuminate when a starter interlock is in operation.",
+        "S4.4 TPMS malfunction.",
+        "(a) The vehicle shall be equipped with a tire pressure monitoring system that includes a telltale that provides a warning to the driver not more than 20 minutes after the occurrence of a malfunction that affects the generation or transmission of control or response signals in the vehicle's tire pressure monitoring system. The vehicle's TPMS malfunction indicator shall meet the requirements of either S4.4(b) or S4.4(c).",
+        "(b) Dedicated TPMS malfunction telltale. The vehicle meets the requirements of S4.4(a) when equipped with a dedicated TPMS malfunction telltale that:",
+        "(1) Is mounted inside the occupant compartment in front of and in clear view of the driver;",
+        "(2) Is identified by the word “TPMS” as described under the “Tire Pressure Monitoring System Malfunction” Telltale in Table 1 of Standard No. 101 (49 CFR 571.101);",
+        "(3) Continues to illuminate the TPMS malfunction telltale under the conditions specified in S4.4(a) for as long as the malfunction exists, whenever the ignition locking system is in the “On” (“Run”) position; and",
+        "(4) (i) Except as provided in paragraph (ii), each dedicated TPMS malfunction telltale must be activated as a check of lamp function either when the ignition locking system is activated to the “On” (“Run”) position when the engine is not running, or when the ignition locking system is in a position between “On” (“Run”) and “Start” that is designated by the manufacturer as a check position.",
+        "(ii) The dedicated TPMS malfunction telltale need not be activated when a starter interlock is in operation.",
+        "(c) Combination low tire pressure/TPMS malfunction telltale. The vehicle meets the requirements of S4.4(a) when equipped with a combined Low Tire Pressure/TPMS malfunction telltale that:",
+        "(1) Meets the requirements of S4.2 and S4.3; and",
+        "(2) Flashes for a period of at least 60 seconds but no longer than 90 seconds upon detection of any condition specified in S4.4(a) after the ignition locking system is activated to the “On” (“Run”) position. After each period of prescribed flashing, the telltale must remain continuously illuminated as long as a malfunction exists and the ignition locking system is in the “On” (“Run”) position. This flashing and illumination sequence must be repeated each time the ignition locking system is placed in the “On” (“Run”) position until the situation causing the malfunction has been corrected. Multiple malfunctions occurring during any ignition cycle may, but are not required to, reinitiate the prescribed flashing sequence.",
+        "S4.5 Written instructions.",
+        "(a) Beginning on September 1, 2006, the owner's manual in each vehicle certified as complying with S4 must provide an image of the Low Tire Pressure Telltale symbol (and an image of the TPMS Malfunction Telltale warning (“TPMS”), if a dedicated telltale is utilized for this function) with the following statement in English:",
+        "(b) The owner's manual may include additional information about the time for the TPMS telltale(s) to extinguish once the low tire pressure condition or the malfunction is corrected. It may also include additional information about the significance of the low tire pressure warning telltale illuminating, a description of corrective action to be undertaken, whether the tire pressure monitoring system functions with the vehicle's spare tire (if provided), and how to use a reset button, if one is provided.",
+        "(c) If a vehicle does not come with an owner's manual, the required information shall be provided in writing to the first purchaser of the vehicle.",
+        "S5 Test conditions.",
+        "S5.1 Ambient temperature. The ambient temperature is between 0 °C (32 °F) and 40 °C (104 °F).",
+        "S5.2 Road test surface. Compliance testing is conducted on any portion of the Southern Loop of the Treadwear Test Course defined in appendix A and Figure 2 of section 575.104 of this chapter. The road surface is dry during testing.",
+        "S5.3 Vehicle conditions.",
+        "S5.3.1 Test weight. The vehicle may be tested at any weight between its lightly loaded vehicle weight and its gross vehicle weight rating (GVWR) without exceeding any of its gross axle weight ratings.",
+        "S5.3.2 Vehicle speed. The vehicle's TPMS is calibrated and tested at speeds between 50 km/h (31.1 mph) and 100 km/h (62.2 mph). For vehicles equipped with cruise control, cruise control is not to be engaged during testing.",
+        "S5.3.3 Rim position. The vehicle rims may be positioned at any wheel position, consistent with any related instructions or limitations in the vehicle owner's manual.",
+        "S5.3.4 Stationary location. The vehicle's tires are shaded from direct sun when the vehicle is parked.",
+        "S5.3.5 Brake pedal application. Driving time shall not accumulate during service brake application.",
+        "S5.3.6 Range of conditions or test parameters. Whenever a range of conditions or test parameters is specified in this standard, the vehicle must meet applicable requirements when tested at any point within the range.",
+        "S5.3.7 Tires. The vehicle is tested with the tires installed on the vehicle at the time of initial vehicle sale, excluding the spare tire (if provided). However, the spare tire may be utilized for TPMS malfunction testing purposes.",
+        "S6 Test procedures.",
+        "(a) Inflate the vehicle's tires to the cold tire inflation pressure(s) provided on the vehicle placard or the tire inflation pressure label.",
+        "(b) With the vehicle stationary and the ignition locking system in the “Lock” or “Off” position, activate the ignition locking system to the “On” (“Run”) position or, where applicable, the appropriate position for the lamp check. The tire pressure monitoring system must perform a check of lamp function for the low tire pressure telltale as specified in paragraph S4.3.3 of this standard. If the vehicle is equipped with a separate TPMS malfunction telltale, the tire pressure monitoring system also must perform a check of lamp function as specified in paragraph S4.4(b)(4) of this standard.",
+        "(c) If applicable, set or reset the tire pressure monitoring system in accordance with the instructions in the vehicle owner's manual.",
+        "(d) System calibration/learning phase.",
+        "(1) Drive the vehicle for up to 15 minutes of cumulative time (not necessarily continuously) along any portion of the test course.",
+        "(2) Reverse direction on the course and drive the vehicle for an additional period of time for a total cumulative time of 20 minutes (including the time in S6(d)(1), and not necessarily continuously).",
+        "(e) Stop the vehicle and deflate any combination of one to four tires until the deflated tire(s) is (are) at 7 kPa (1 psi) below the inflation pressure at which the tire pressure monitoring system is required to illuminate the low tire pressure warning telltale.",
+        "(f) System detection phase.",
+        "(1) Within 5 minutes of reducing the inflation pressure in the tire(s), drive the vehicle for up to 10-15 minutes of cumulative time (not necessarily continuously) along any portion of the test course.",
+        "(2) Reverse direction on the course and drive the vehicle for an additional period of time for a total cumulative time of 20 minutes (including the time in S6(f)(1), and not necessarily continuously).",
+        "(3) The sum of the total cumulative drive time under paragraphs S6(f)(1) and (2) shall be the lesser of 20 minutes or the time at which the low tire pressure telltale illuminates.",
+        "(4) If the low tire pressure telltale did not illuminate, discontinue the test.",
+        "(g) If the low tire pressure telltale illuminated during the procedure in paragraph S6(f), deactivate the ignition locking system to the “Off” or “Lock” position. After a 5-minute period, activate the vehicle's ignition locking system to the “On” (“Run”) position. The telltale must illuminate and remain illuminated as long as the ignition locking system is in the “On” (“Run”) position.",
+        "(h) Keep the vehicle stationary for a period of up to one hour with the engine off.",
+        "(i) Inflate all of the vehicle's tires to the same inflation pressure used in paragraph S6(a). If the vehicle's tire pressure monitoring system has a manual reset feature, reset the system in accordance with the instructions specified in the vehicle owner's manual. Determine whether the telltale has extinguished. If necessary, drive the vehicle until the telltale has been extinguished.",
+        "(j) The test may be repeated, using the test procedures in paragraphs S6(a)-(b) and S6(d)-(i), with any one, two, three, or four of the tires on the vehicle under-inflated.",
+        "(k) Simulate one TPMS malfunction by disconnecting the power source to any TPMS component, disconnecting any electrical connection between TPMS components, or installing a tire or wheel on the vehicle that is incompatible with the TPMS. When simulating a TPMS malfunction, the electrical connections for the telltale lamps are not to be disconnected.",
+        "(l) TPMS malfunction detection.",
+        "(1) Drive the vehicle for up to 15 minutes of cumulative time (not necessarily continuously) along any portion of the test course.",
+        "(2) Reverse direction on the course and drive the vehicle for an additional period of time for a total cumulative time of 20 minutes (including the time in S6(l)(1), and not necessarily continuously).",
+        "(3) The sum of the total cumulative drive time under paragraphs S6(l)(1) and (2) shall be the lesser of 20 minutes or the time at which the TPMS malfunction telltale illuminates.",
+        "(4) If the TPMS malfunction indicator did not illuminate in accordance with paragraph S4.4, as required, discontinue the test.",
+        "(m) If the TPMS malfunction indicator illuminated during the procedure in paragraph S6(l), deactivate the ignition locking system to the “Off” or “Lock” position. After a 5-minute period, activate the vehicle's ignition locking system to the “On” (“Run”) position. The TPMS malfunction indicator must again signal a malfunction and remain illuminated as long as the ignition locking system is in the “On” (“Run”) position.",
+        "(n) Restore the TPMS to normal operation. If necessary, drive the vehicle until the telltale has extinguished.",
+        "(o) The test may be repeated using the test procedures in paragraphs S6(k)-(n), with each such test limited to simulation of a single malfunction.",
+        "S7 Phase-in schedule.",
+        "S7.1 Vehicles manufactured on or after October 5, 2005, and before September 1, 2006. For vehicles manufactured on or after October 5, 2005, and before September 1, 2006, the number of vehicles complying with this standard (except for the provisions of S4.4 unless the manufacturer elects to also certify to those provisions) must not be less than 20 percent of:",
+        "(a) The manufacturer's average annual production of vehicles manufactured on or after September 1, 2002, and before October 5, 2005; or",
+        "(b) The manufacturer's production on or after October 5, 2005, and before September 1, 2006.",
+        "S7.2 Vehicles manufactured on or after September 1, 2006, and before September 1, 2007. For vehicles manufactured on or after September 1, 2006, and before September 1, 2007, the number of vehicles complying with this standard (except for the provisions of S4.4 unless the manufacturer elects to also certify to those provisions) must not be less than 70 percent of:",
+        "(a) The manufacturer's average annual production of vehicles manufactured on or after September 1, 2003, and before September 1, 2006; or",
+        "(b) The manufacturer's production on or after September 1, 2006, and before September 1, 2007.",
+        "S7.3 Vehicles manufactured on or after September 1, 2007. Except as provided in S7.7, all vehicles manufactured on or after September 1, 2007 must comply with all requirements of this standard.",
+        "S7.4 Calculation of complying vehicles.",
+        "(a) Carry-Forward Credits. For purposes of complying with S7.1, a manufacturer may count a vehicle if it is certified as complying with this standard and is manufactured on or after April 8, 2005, but before September 1, 2006.",
+        "(b) For purposes of complying with S7.2, a manufacturer may count a vehicle if it:",
+        "(1) (i) Is certified as complying with this standard and is manufactured on or after April 8, 2005, but before September 1, 2007; and",
+        "(ii) Is not counted toward compliance with S7.1; or",
+        "(2) Is manufactured on or after September 1, 2006, but before September 1, 2007.",
+        "(c) Carry-Backward Credits. At the vehicle manufacturer's option, for purposes of complying with S7.1, a manufacturer may count a vehicle it plans to manufacture and to certify as complying with this standard that will be produced on or after September 1, 2006 but before September 1, 2007. However, a vehicle counted toward compliance with S7.1 may not be counted toward compliance with S7.2. If the vehicle manufacturer decides to exercise the option for carry-backward credits, the manufacturer must indicate this in its report for the production period corresponding to S7.1 filed pursuant to 49 CFR 585.66. The vehicles are counted in fulfillment of the requirements of S7.1, subject to actually being produced in compliance with this standard during the specified time period and not being counted toward the requirements of S7.2.",
+        "S7.5 Vehicles produced by more than one manufacturer.",
+        "S7.5.1 For the purpose of calculating average annual production of vehicles for each manufacturer and the number of vehicles manufactured by each manufacturer under S7.1 through S7.3, a vehicle produced by more than one manufacturer must be attributed to a single manufacturer as follows, subject to S7.5.2:",
+        "(a) A vehicle that is imported must be attributed to the importer.",
+        "(b) A vehicle manufactured in the United States by more than one manufacturer, one of which also markets the vehicle, must be attributed to the manufacturer that markets the vehicle.",
+        "S7.5.2 A vehicle produced by more than one manufacturer must be attributed to any one of the vehicle's manufacturers specified by an express written contract, reported to the National Highway Traffic Safety Administration under 49 CFR part 585, between the manufacturer so specified and the manufacturer to which the vehicle would otherwise be attributed under S7.5.1.",
+        "S7.6 Small volume manufacturers. Vehicles manufactured by a manufacturer that produces fewer than 5,000 vehicles for sale in the United States during the period of September 1, 2005 to August 31, 2006, or the period from September 1, 2006 to August 31, 2007, are not subject to the corresponding requirements of S7.1, S7.2, and S7.4.",
+        "S7.7 Final-stage manufacturers and alterers. Vehicles that are manufactured in two or more stages or that are altered (within the meaning of 49 CFR 567.7) after having previously been certified in accordance with part 567 of this chapter are not subject to the requirements of S7.1 through S7.4. Instead, vehicles that are manufactured in two or more stages or that are altered must comply with this standard beginning on September 1, 2008."
+      ],
+      "source": "CFR-2025-title49-vol6.xml",
+      "edition": "2025-10-01"
+    },
+    {
+      "section": "573.6",
+      "title": "Defect and noncompliance information report.",
+      "paragraphs": [
+        "(a) Each manufacturer shall furnish a report to the NHTSA for each defect in his vehicles or in his items of original or replacement equipment that he or the Administrator determines to be related to motor vehicle safety, and for each noncompliance with a motor vehicle safety standard in such vehicles or items of equipment which either he or the Administrator determines to exist.",
+        "(b) Each report shall be submitted not more than 5 working days after a defect in a vehicle or item of equipment has been determined to be safety related, or a noncompliance with a motor vehicle safety standard has been determined to exist. At a minimum, information required by paragraphs (c)(1), (2), and (5) of this section shall be submitted in the initial report. The remainder of the information required by paragraph (c) of this section that is not available within the five-day period shall be submitted within 5 working days after the manufacturer has confirmed the accuracy of the information. In addition, each manufacturer shall amend information required by paragraphs (c)(2), (3), and (8)(i) or (ii) within 5 working days after it has new information that updates or corrects information that was previously reported. Each manufacturer submitting new information relative to a previously submitted report shall refer to the recall campaign number when a number has been assigned by the NHTSA.",
+        "(c) Each manufacturer shall include in each report the information specified below.",
+        "(1) The manufacturer's name: The full corporate or individual name of the fabricating manufacturer and any brand name or trademark owner of the vehicle or item of equipment shall be spelled out, except that such abbreviations as “Co.” or “Inc.”, and their foreign equivalents, and the first and middle initials of individuals, may be used. In the case of a defect or noncompliance decided to exist in an imported vehicle or item of equipment, the agency designated by the fabricating manufacturer pursuant to 49 U.S.C. section 30164(a) shall be also stated. If the fabricating manufacturer is a corporation that is controlled by another corporation that assumes responsibility for compliance with all requirements of this part the name of the controlling corporation may be used.",
+        "(2) Identification of the vehicles or items of motor vehicle equipment potentially containing the defect or noncompliance, including a description of the manufacturer's basis for its determination of the recall population and a description of how the vehicles or items of equipment to be recalled differ from similar vehicles or items of equipment that the manufacturer has not included in the recall.",
+        "(i) In the case of passenger cars, the identification shall be by the make, line, model year, the inclusive dates (month and year) of manufacture, and any other information necessary to describe the vehicles.",
+        "(ii) In the case of vehicles other than passenger cars, the identification shall be by body style or type, inclusive dates (month and year) of manufacture and any other information necessary to describe the vehicles, such as GVWR or class for trucks, displacement (cc) for motorcycles, and number of passengers for buses.",
+        "(iii) In the case of items of motor vehicle equipment, the identification shall be by the generic name of the component (tires, child seating systems, axles, etc.), part number (for tires, a range of tire identification numbers, as required by 49 CFR 574.5 ), size and function if applicable, the inclusive dates (month and year) of manufacture if available, brand (or trade) name, model name, model number, as applicable, and any other information necessary to describe the items.",
+        "(iv) In the case of motor vehicles or items of motor vehicle equipment in which the component that contains the defect or noncompliance was manufactured by a different manufacturer from the reporting manufacturer, the reporting manufacturer shall identify the component and, if known, the component's country of origin ( i.e. final place of manufacture or assembly), the manufacturer and/or assembler of the component by name, business address, and business telephone number. If the reporting manufacturer does not know the identity of the manufacturer of the component, it shall identify the entity from which it was obtained. If at the time of submission of the initial report, the reporting manufacturer does not know the country of origin of the component, the manufacturer shall ascertain the country of origin and submit a supplemental report with that information once it becomes available.",
+        "(v) In the case of items of motor vehicle equipment, the manufacturer of the equipment shall identify by name, business address, and business telephone number every manufacturer that purchases the defective or noncomplying component for use or installation in new motor vehicles or new items of motor vehicle equipment.",
+        "(3) The total number of vehicles or items of equipment potentially containing the defect or noncompliance, and where available the number of vehicles or items of equipment in each group identified pursuant to paragraph (c)(2) of this section.",
+        "(4) The percentage of vehicles or items of equipment specified pursuant to paragraph (c)(2) of this section estimated to actually contain the defect or noncompliance.",
+        "(5) A description of the defect or noncompliance, including both a brief summary and a detailed description, with graphic aids as necessary, of the nature and physical location (if applicable) of the defect or noncompliance. In addition, the manufacturer shall identify and describe the risk to motor vehicle safety reasonably related to the defect or noncompliance consistent with its evaluation of risk required by 49 CFR 577.5(f).",
+        "(6) In the case of a defect, a chronology of all principal events that were the basis for the determination that the defect related to motor vehicle safety, including a summary of all warranty claims, field or service reports, and other information, with their dates of receipt.",
+        "(7) In the case of a noncompliance, the test results and other information that the manufacturer considered in determining the existence of the noncompliance. The manufacturer shall identify the date of each test and observation that indicated that a noncompliance might or did exist.",
+        "(8)(i) A description of the manufacturer's program for remedying the defect or noncompliance. This program shall include a plan for reimbursing an owner or purchaser who incurred costs to obtain a remedy for the problem addressed by the recall within a reasonable time in advance of the manufacturer's notification of owners, purchasers and dealers, in accordance with § 573.13 of this part. A manufacturer's plan may incorporate by reference a general reimbursement plan it previously submitted to NHTSA, together with information specific to the individual recall. Information required by § 573.13 that is not in a general reimbursement plan shall be submitted in the manufacturer's report to NHTSA under this section. If a manufacturer submits one or more general reimbursement plans, the manufacturer shall update each plan every two years, in accordance with § 573.13. The manufacturer's remedy program and reimbursement plans will be available for inspection by the public at NHTSA headquarters.",
+        "(ii) The estimated date(s) on which it will begin sending notifications to owners, and to dealers and distributors, that there is a safety-related defect or noncompliance and that a remedy without charge will be available to owners, and the estimated date(s) on which it will complete such notifications (if different from the beginning date). If a manufacturer subsequently becomes aware that either the beginning or the completion dates reported to the agency for any of the notifications will be delayed by more than two weeks, it shall promptly advise the agency of the delay and the reasons therefore, and furnish a revised estimate.",
+        "(iii) If a manufacturer intends to file a petition for an exemption from the recall requirements of the Act on the basis that a defect or noncompliance is inconsequential as it relates to motor vehicle safety, it shall notify NHTSA of that intention in its report to NHTSA of the defect or noncompliance under this section. If such a petition is filed and subsequently denied, the manufacturer shall provide the information required by paragraph (c)(8)(ii) of this section within five Federal government business days from the date the petition denial is published in the Federal Register.",
+        "(iv) If a manufacturer advises NHTSA that it intends to file such a petition for exemption from the notification and remedy requirements on the grounds that the defect or noncompliance is inconsequential as it relates to motor vehicle safety, and does not do so within the 30-day period established by 49 CFR 556.4(c), the manufacturer must submit the information required by paragraph (c)(8)(ii) of this section no later than the end of that 30-day period.",
+        "(9) In the case of a remedy program involving the replacement of tires, the manufacturer's program for remedying the defect or noncompliance shall:",
+        "(i) Address how the manufacturer will assure that the entities replacing the tires are aware of the legal requirements related to recalls of tires established by 49 U.S.C. Chapter 301 and regulations thereunder. At a minimum, the manufacturer shall notify its owned stores and/or distributors, as well as all independent outlets that are authorized to replace the tires that are the subject of the recall, annually or for each individual recall that the manufacturer conducts, about the ban on the sale of new defective or noncompliant tires (49 CFR 573.11); the prohibition on the sale of new and used defective and noncompliant tires (49 CFR 573.12); and the duty to notify NHTSA of any sale of a new or used recalled tire for use on a motor vehicle (49 CFR 573.10). For tire outlets that are manufacturer-owned or otherwise subject to the control of the manufacturer, the manufacturer shall also provide directions to comply with these statutory provisions and the regulations thereunder.",
+        "(ii) Address how the manufacturer will prevent, to the extent reasonably within its control, the recalled tires from being resold for installation on a motor vehicle. At a minimum, the manufacturer shall include the following information, to be furnished to each tire outlet that it owns, or that is authorized to replace tires that are recalled, either annually or for each individual recall the manufacturer conducts:",
+        "(A) Written directions to manufacturer-owned and other manufacturer-controlled outlets to alter the recalled tires permanently so that they cannot be used on vehicles. These shall include instructions on the means to render recalled tires unsuitable for resale for installation on motor vehicles and instructions to perform the incapacitation of each recalled tire, with the exception of any tires that are returned to the manufacturer pursuant to a testing program, within 24 hours of receipt of the recalled tire at the outlet. If the manufacturer has a testing program for recalled tires, these directions shall also include criteria for selecting recalled tires for testing and instructions for labeling those tires and returning them promptly to the manufacturer for testing.",
+        "(B) Written guidance to all other outlets which are authorized to replace the recalled tires on how to alter the recalled tires promptly and permanently so that they cannot be used on vehicles.",
+        "(C) A requirement that manufacturer-owned and other manufacturer-controlled outlets report to the manufacturer, either on a monthly basis or within 30 days of the deviation, the number of recalled tires removed from vehicles by the outlet that have not been rendered unsuitable for resale for installation on a motor vehicle within the specified time frame (other than those returned for testing) and describe any such failure to act in accordance with the manufacturer's plan;",
+        "(iii) Address how the manufacturer will limit, to the extent reasonably within its control, the disposal of the recalled tires in landfills and, instead, channel them into a category of positive reuse (shredding, crumbling, recycling, and recovery) or another alternative beneficial non-vehicular use. At a minimum, the manufacturer shall include the following information, to be furnished to each tire outlet that it owns or that is authorized to replace tires that are recalled, either annually or for each individual recall that the manufacturer conducts:",
+        "(A)( 1 ) Written directions that require manufacturer-owned and other manufacturer-controlled outlets either:",
+        "( i ) To ship recalled tires to one or more locations designated by the manufacturer as part of the program or allow the manufacturer to collect and dispose of the recalled tires; or",
+        "( ii ) To ship recalled tires to a location of their own choosing, provided that they comply with applicable state and local laws and regulations regarding disposal of tires.",
+        "( 2 ) Under option (c)(9)(iii)(A)( 1 )( ii ) of this section, the directions must also include further direction and guidance on how to limit the disposal of recalled tires in landfills and, instead, channel them into a category of positive reuse (shredding, crumbling, recycling, and recovery) or another alternative beneficial non-vehicular use.",
+        "(B)( 1 ) Written guidance that authorizes all other outlets that are authorized to replace the recalled tires either:",
+        "( i ) To ship recalled tires to one or more locations designated by the manufacturer or allow the manufacturer to collect and dispose of the recalled tires; or",
+        "( ii ) To ship recalled tires to a location of their own choosing, provided that they comply with applicable state and local laws and regulations regarding disposal of tires.",
+        "( 2 ) Under option (c)(9)(iii)(B)( 1 )( ii ) of this section, the manufacturer must also include further guidance on how to limit the disposal of recalled tires in landfills and, instead, channel them into a category of positive reuse (shredding, crumbling, recycling, and recovery) or another alternative beneficial non-vehicular use.",
+        "(C) A requirement that manufacturer-owned and other manufacturer-controlled outlets report to the manufacturer, on a monthly basis or within 30 days of the deviation, the number of recalled tires disposed of in violation of applicable state and local laws and regulations, and describe any such failure to act in accordance with the manufacturer's plan; and",
+        "(D) A description of the manufacturer's program for disposing of the recalled tires that are returned to the manufacturer or collected by the manufacturer from the retail outlets, including, at a minimum, statements that the returned tires will be disposed of in compliance with applicable state and local laws and regulations regarding disposal of tires, and will be channeled, insofar as possible, into a category of positive reuse (shredding, crumbling, recycling and recovery) or another alternative beneficial non-vehicular use, instead of being disposed of in landfills.",
+        "(iv) To the extent that the manufacturer wishes to limit the frequency of shipments of recalled tires, it must specify both a minimum time period and a minimum weight for the shipments and provide that shipments may be made at whichever minimum occurs first.",
+        "(v) Written directions required under this paragraph to be furnished to a manufacturer-owned or controlled outlet shall be sent to the person in charge of each outlet by first-class mail or by electronic means, such as FAX transmissions or e-mail, with further instructions to notify all employees of the outlet who are involved with removal, rendering unsuitable for use, or disposition of recalled tires of the applicable requirements and procedures.",
+        "(vi) Manufacturers must implement the plans for disposition of recalled tires that they file with NHTSA pursuant to this paragraph. The failure of a manufacturer to implement its plan in accordance with its terms constitutes a violation of the Safety Act.",
+        "(10) A representative copy of all notices, bulletins, and other communications that relate directly to the defect or noncompliance and are sent to more than one manufacturer, distributor, dealer or purchaser. These copies shall be submitted to NHTSA's Recall Management Division (NVS-215) (RMD), not later than 5 days after they are initially sent to manufacturers, distributors, dealers, or purchasers. Submission shall be made pursuant to § 573.9 of this part.",
+        "(11) The manufacturer's campaign number, if not identical to the identification number assigned by NHTSA."
+      ],
+      "source": "CFR-2025-title49-vol7.xml",
+      "edition": "2025-10-01"
+    }
+  ],
+  "edges": [
+    [
+      "24V935",
+      "has_filing",
+      "24V935-2024-12-17.pdf",
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-17.pdf",
+      "states_population",
+      694304,
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-17.pdf",
+      "cites",
+      "571.138",
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-17.pdf",
+      "names_product",
+      "Model 3",
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-17.pdf",
+      "names_product",
+      "Model Y",
+      "PDF p.1"
+    ],
+    [
+      "24V935",
+      "has_filing",
+      "24V935-2024-12-23.pdf",
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-23.pdf",
+      "states_population",
+      696281,
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-23.pdf",
+      "cites",
+      "571.138",
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-23.pdf",
+      "names_product",
+      "Cybertruck",
+      "PDF p.1"
+    ],
+    [
+      "24V935-2024-12-23.pdf",
+      "names_product",
+      "Model 3",
+      "PDF p.1"
+    ],
+    [
+      "25E051",
+      "has_filing",
+      "25E051-2025-09-03.pdf",
+      "PDF p.1"
+    ],
+    [
+      "25E051-2025-09-03.pdf",
+      "states_population",
+      607,
+      "PDF p.1"
+    ],
+    [
+      "25E051-2025-09-03.pdf",
+      "cites",
+      "571.110",
+      "PDF p.1"
+    ],
+    [
+      "25E051-2025-09-03.pdf",
+      "names_product",
+      "NTE028A",
+      "PDF p.1"
+    ],
+    [
+      "25E051",
+      "has_filing",
+      "25E051-2025-09-05.pdf",
+      "PDF p.1"
+    ],
+    [
+      "25E051-2025-09-05.pdf",
+      "states_population",
+      613,
+      "PDF p.1"
+    ],
+    [
+      "25E051-2025-09-05.pdf",
+      "cites",
+      "571.110",
+      "PDF p.1"
+    ],
+    [
+      "25E051-2025-09-05.pdf",
+      "names_product",
+      "NTE028A",
+      "PDF p.1"
+    ],
+    [
+      "25E051",
+      "has_filing",
+      "25E051-acknowledgment.pdf",
+      "PDF p.1"
+    ],
+    [
+      "25E051-acknowledgment.pdf",
+      "states_population",
+      607,
+      "PDF p.1"
+    ],
+    [
+      "25E051-acknowledgment.pdf",
+      "cites",
+      "571.110",
+      "PDF p.1"
+    ],
+    [
+      "25E051-acknowledgment.pdf",
+      "names_product",
+      "NTE028A",
+      "PDF p.1"
+    ],
+    [
+      "25E051-acknowledgment.pdf",
+      "names_product",
+      "TRUCK",
+      "PDF p.1"
+    ],
+    [
+      "571.110",
+      "has_edition",
+      "CFR-2024-title49-vol6.xml",
+      "2024-10-01"
+    ],
+    [
+      "571.138",
+      "has_edition",
+      "CFR-2024-title49-vol6.xml",
+      "2024-10-01"
+    ],
+    [
+      "571.110",
+      "has_edition",
+      "CFR-2025-title49-vol6.xml",
+      "2025-10-01"
+    ],
+    [
+      "571.138",
+      "has_edition",
+      "CFR-2025-title49-vol6.xml",
+      "2025-10-01"
+    ],
+    [
+      "573.6",
+      "has_edition",
+      "CFR-2025-title49-vol7.xml",
+      "2025-10-01"
+    ]
+  ]
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "file": "24V935-2024-12-17.pdf",
+    "image": "pages/24V935-2024-12-17-p1.png",
+    "population": 694304,
+    "text": "Number of potentially involved :694,304",
+    "box": [
+      [
+        539.0,
+        313.0
+      ],
+      [
+        844.0,
+        313.0
+      ],
+      [
+        844.0,
+        333.0
+      ],
+      [
+        539.0,
+        333.0
+      ]
+    ],
+    "confidence": 0.97623
+  },
+  {
+    "file": "24V935-2024-12-23.pdf",
+    "image": "pages/24V935-2024-12-23-p1.png",
+    "population": 696281,
+    "text": "Number of potentially involved :696,281",
+    "box": [
+      [
+        540.0,
+        314.0
+      ],
+      [
+        843.0,
+        314.0
+      ],
+      [
+        843.0,
+        334.0
+      ],
+      [
+        540.0,
+        334.0
+      ]
+    ],
+    "confidence": 0.99857
+  },
+  {
+    "file": "25E051-2025-09-03.pdf",
+    "image": "pages/25E051-2025-09-03-p1.png",
+    "population": 607,
+    "text": "Total number of potentially involved: 607",
+    "box": [
+      [
+        486.0,
+        330.0
+      ],
+      [
+        814.0,
+        330.0
+      ],
+      [
+        814.0,
+        350.0
+      ],
+      [
+        486.0,
+        350.0
+      ]
+    ],
+    "confidence": 0.99047
+  },
+  {
+    "file": "25E051-2025-09-05.pdf",
+    "image": "pages/25E051-2025-09-05-p1.png",
+    "population": 613,
+    "text": "Total number of potentially involved: 613",
+    "box": [
+      [
+        486.0,
+        330.0
+      ],
+      [
+        815.0,
+        330.0
+      ],
+      [
+        815.0,
+        350.0
+      ],
+      [
+        486.0,
+        350.0
+      ]
+    ],
+    "confidence": 0.99063
+  },
+  {
+    "file": "25E051-acknowledgment.pdf",
+    "image": "pages/25E051-acknowledgment-p1.png",
+    "population": 607,
+    "text": "Potential Number of Units Affected: 607",
+    "box": [
+      [
+        68.0,
+        736.0
+      ],
+      [
+        383.0,
+        736.0
+      ],
+      [
+        383.0,
+        753.0
+      ],
+      [
+        68.0,
+        753.0
+      ]
+    ],
+    "confidence": 0.99582
+  }
+]

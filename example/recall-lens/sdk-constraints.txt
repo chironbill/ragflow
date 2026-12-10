@@ -1,0 +1,5 @@
+smolagents==1.23.0
+fastmcp==2.14.7
+mcp==1.29.1
+mcpadapt==0.1.19
+openai==3.66.0
