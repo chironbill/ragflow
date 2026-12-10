@@ -82,6 +82,7 @@ jobs:
           docker ps -a --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}' > "$RUNNER_TEMP/nexent-output/containers.txt"
           docker inspect nexent-elasticsearch --format '{{.State.Status}} {{.State.ExitCode}} {{if .State.Health}}{{.State.Health.Status}}{{end}}' > "$RUNNER_TEMP/nexent-output/elasticsearch-status.txt" 2>&1 || true
           docker logs nexent-elasticsearch 2>&1 | grep -Ei 'bootstrap checks failed|no space|accessdeniedexception|outofmemoryerror|fatal exception|node locks' | cut -c1-1600 > "$RUNNER_TEMP/nexent-output/elasticsearch-diagnostics.txt" || true
+          docker logs nexent-config 2>&1 | grep -Ei 'agent import error|skill.*(failed|invalid)|failed to get all mcp tools' | cut -c1-900 > "$RUNNER_TEMP/nexent-output/import-diagnostics.txt" || true
           df -h / > "$RUNNER_TEMP/nexent-output/disk.txt"
       - uses: actions/upload-artifact@v4
         if: always()

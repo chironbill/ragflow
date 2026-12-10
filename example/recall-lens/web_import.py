@@ -126,7 +126,22 @@ def main():
             request(client,"POST","/mcp/add",json=dict(name="recall-lens",server_url=a.mcp,enabled=True))
         index_name=ensure_knowledge(client,embed)
         print("工作台知识索引已返回公开证据",flush=True)
-        result=request(client,"POST","/agent/import",json=import_payload(a.mcp,index_name))
+        # Registering the MCP server is separate from scanning the tenant's callable tool catalog.
+        request(client,"GET","/tool/scan_tool")
+        catalog=request(client,"GET","/tool/list")
+        payload=import_payload(a.mcp,index_name)
+        tools=payload["agent_info"]["agent_info"]["731"]["tools"]
+        for tool in tools:
+            visible=lookup(catalog,"class_name",tool["class_name"])
+            if not visible:
+                raise RuntimeError(f"工作台工具目录缺少{tool['class_name']}，请核对MCP状态和权限")
+            if tool["source"]=="local" and isinstance(visible.get("params"),list):
+                allowed={entry["name"] for entry in visible["params"]}
+                if "index_names" not in allowed:
+                    raise RuntimeError("当前工作台知识检索工具未公开知识库绑定参数")
+                tool["params"]={k:v for k,v in tool["params"].items() if k in allowed}
+        print("工作台已扫描并核对五个工具",flush=True)
+        result=request(client,"POST","/agent/import",json=payload)
         agent_id=int(result["agent_id"])
         if a.publish:
             request(client,"POST",f"/agent/{agent_id}/publish",json={

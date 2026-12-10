@@ -1,0 +1,10 @@
+{
+  "scope": "Fresh ZIP extraction and separate Python virtual environments",
+  "python": "3.11.18",
+  "dependency_check": "PASS",
+  "rule_assertions": 26,
+  "http_mcp": "PASS",
+  "official_sdk_cases": 4,
+  "model": "qwen2.5-1.5b-q4km.gguf",
+  "model_download": "Existing local files verified by SHA-256"
+}

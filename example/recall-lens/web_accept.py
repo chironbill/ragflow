@@ -27,6 +27,25 @@ def sse(lines):
         yield json.loads("\n".join(data))
 
 
+def locate_conversation(client,question):
+    recent=client.get("/api/nb/v1/conversations")
+    recent.raise_for_status()
+    rows=recent.json().get("data") or []
+    if not isinstance(rows,list):
+        return None
+    ordered=sorted(rows,key=lambda row:row.get("last_activity_time") or row.get("update_time") or 0,reverse=True)
+    for item in ordered[:10]:
+        cid=item.get("conversation_id")
+        if not cid:
+            continue
+        detail=client.get(f"/api/nb/v1/conversations/{quote(str(cid),safe='')}")
+        detail.raise_for_status()
+        history=(detail.json().get("data") or {}).get("history") or []
+        if any(entry.get("role")=="user" and entry.get("content")==question for entry in history):
+            return str(cid)
+    return None
+
+
 def run_case(client, agent, fixture, path):
     request={"agent_name":agent,"query":fixture["question"],"final_answer_mode":"complete"}
     with client.stream("POST","/api/nb/v1/chat/run",json=request,
@@ -52,6 +71,8 @@ def run_case(client, agent, fixture, path):
         raise ValueError(f"{fixture['case']}完整答复和已核验原件结论不一致，见{path}")
     if not conversation_id:
         conversation_id=next((str(r["conversation_id"]) for r in rows if r.get("conversation_id")),None)
+    if not conversation_id:
+        conversation_id=locate_conversation(client,fixture["question"])
     return {"case":fixture["case"],"question":fixture["question"],"tools":tools,
             "trace":path.name,"answer":answer,"conversation_id":conversation_id}
 
