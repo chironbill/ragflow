@@ -22,6 +22,8 @@ jobs:
           docker version
           docker compose version
           sudo sysctl -w vm.max_map_count=1048576
+          # The official Elasticsearch image writes as uid 1000. GitHub's runner has a different uid.
+          sudo install -d -o 1000 -g "$(id -g)" -m 0775 "$RUNNER_TEMP/nexent-data/elasticsearch"
           mkdir -p "$RUNNER_TEMP/nexent-output"
           git init "$RUNNER_TEMP/nexent"
           git -C "$RUNNER_TEMP/nexent" remote add origin https://github.com/ModelEngine-Group/nexent.git
@@ -78,7 +80,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/nexent-output"
           docker ps -a --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}' > "$RUNNER_TEMP/nexent-output/containers.txt"
           docker inspect nexent-elasticsearch --format '{{.State.Status}} {{.State.ExitCode}} {{if .State.Health}}{{.State.Health.Status}}{{end}}' > "$RUNNER_TEMP/nexent-output/elasticsearch-status.txt" 2>&1 || true
-          docker logs nexent-elasticsearch 2>&1 | grep -Ei 'bootstrap checks failed|vm.max_map_count|no space|accessdeniedexception|outofmemoryerror|fatal exception' | cut -c1-450 > "$RUNNER_TEMP/nexent-output/elasticsearch-diagnostics.txt" || true
+          docker logs nexent-elasticsearch 2>&1 | grep -Ei 'bootstrap checks failed|no space|accessdeniedexception|outofmemoryerror|fatal exception|node locks' | cut -c1-1600 > "$RUNNER_TEMP/nexent-output/elasticsearch-diagnostics.txt" || true
           df -h / > "$RUNNER_TEMP/nexent-output/disk.txt"
       - uses: actions/upload-artifact@v4
         if: always()

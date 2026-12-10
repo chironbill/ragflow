@@ -56,7 +56,7 @@ def ensure_env(name,dependencies):
     exe=directory/("Scripts/python.exe" if os.name=="nt" else "bin/python")
     if not exe.is_file():
         venv.EnvBuilder(with_pip=True).create(directory)
-    subprocess.run([str(exe),"-m","pip","install",*dependencies],cwd=ROOT,check=True)
+    subprocess.run([str(exe),"-m","pip","install","--timeout","75","--retries","5",*dependencies],cwd=ROOT,check=True)
     subprocess.run([str(exe),"-m","pip","check"],cwd=ROOT,check=True)
     return exe
 
@@ -71,8 +71,13 @@ def main():
         tools=ensure_env(".venv",["-r","requirements.txt"])
         subprocess.run([str(tools),"verify.py"],cwd=ROOT,check=True)
     if args.mode=="sdk":
-        ensure_env(".sdk",["-c","sdk-constraints.txt",
-            f"nexent @ https://github.com/ModelEngine-Group/nexent/archive/{VERSION}.zip#subdirectory=sdk"])
+        wheel=ROOT/"vendor/nexent-0.1.2-py3-none-any.whl"
+        source=f"nexent @ https://github.com/ModelEngine-Group/nexent/archive/{VERSION}.zip#subdirectory=sdk"
+        if wheel.is_file():
+            if sha256(wheel)!="f03138057c13bc76554efd06e3ae237812e6ad083b033c080d5f4b53689cf4f7":
+                raise RuntimeError("Nexent SDK安装包未通过SHA-256校验")
+            source=str(wheel)
+        ensure_env(".sdk",["-c","sdk-constraints.txt",source])
     if args.mode in {"models","web","sdk"}:
         rt=ROOT/"runtime"
         rt.mkdir(exist_ok=True)

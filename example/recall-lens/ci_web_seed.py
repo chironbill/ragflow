@@ -11,9 +11,17 @@ from web_import import request
 
 
 def login(c, email, password):
+    c.cookies.clear()
+    c.headers.pop("Authorization",None)
     payload=request(c,"POST","/user/signin",json={"email":email,"password":password})
-    match=next((lookup_token(payload,key) for key in ("access_token","accessToken","token")
-                if lookup_token(payload,key)),None)
+    # The Web BFF moves the token into an HttpOnly, sometimes scoped, cookie.
+    match=next((cookie.value for cookie in c.cookies.jar if
+                cookie.name=="nexent_access_token" or cookie.name.startswith("nexent_access_token_")),None)
+    if not match:
+        for key in ("access_token","accessToken","token"):
+            match=lookup_token(payload,key)
+            if match:
+                break
     if not match:
         raise RuntimeError("No session token in signin response")
     c.headers["Authorization"]="Bearer "+match.removeprefix("Bearer ")
