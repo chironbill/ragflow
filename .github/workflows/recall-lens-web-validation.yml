@@ -23,6 +23,7 @@ jobs:
           docker compose version
           sudo sysctl -w vm.max_map_count=1048576
           # The official Elasticsearch image writes as uid 1000. GitHub's runner has a different uid.
+          mkdir -p "$RUNNER_TEMP/nexent-data"
           sudo install -d -o 1000 -g "$(id -g)" -m 0775 "$RUNNER_TEMP/nexent-data/elasticsearch"
           mkdir -p "$RUNNER_TEMP/nexent-output"
           git init "$RUNNER_TEMP/nexent"
