@@ -1,0 +1,14 @@
+NAMES                         STATUS                     PORTS
+nexent-runtime-sandbox        Up 2 minutes               
+nexent-mcp                    Up 4 minutes               0.0.0.0:5011->5011/tcp, [::]:5011->5011/tcp, 0.0.0.0:5015->5015/tcp, [::]:5015->5015/tcp
+nexent-data-process           Up 4 minutes               0.0.0.0:5012->5012/tcp, [::]:5012->5012/tcp, 0.0.0.0:5555->5555/tcp, [::]:5555->5555/tcp
+nexent-gateway                Up 4 minutes (healthy)     0.0.0.0:5013->5013/tcp, [::]:5013->5013/tcp
+nexent-runtime                Up 4 minutes               0.0.0.0:5014->5014/tcp, [::]:5014->5014/tcp
+nexent-config                 Up 4 minutes (healthy)     0.0.0.0:5010->5010/tcp, [::]:5010->5010/tcp
+nexent-nexent-sql-migrate-1   Exited (0) 4 minutes ago   
+nexent-ops                    Up 4 minutes (healthy)     0.0.0.0:5016->5016/tcp, [::]:5016->5016/tcp
+nexent-web                    Up 4 minutes               0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+nexent-redis                  Up 6 minutes (healthy)     0.0.0.0:6379->6379/tcp, [::]:6379->6379/tcp
+nexent-minio                  Up 6 minutes               0.0.0.0:9010->9000/tcp, [::]:9010->9000/tcp, 0.0.0.0:9011->9001/tcp, [::]:9011->9001/tcp
+nexent-elasticsearch          Up 6 minutes (healthy)     0.0.0.0:9210->9200/tcp, [::]:9210->9200/tcp, 0.0.0.0:9310->9300/tcp, [::]:9310->9300/tcp
+nexent-postgresql             Up 6 minutes               0.0.0.0:5434->5432/tcp, [::]:5434->5432/tcp

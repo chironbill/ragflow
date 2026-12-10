@@ -1,0 +1,10 @@
+{
+  "system": "Nexent v2.9.1 official Docker Compose",
+  "repository": "https://github.com/chironbill/ragflow",
+  "workflow_run": "https://github.com/chironbill/ragflow/actions/runs/48494985616",
+  "source_revision": "52dd8a2820eed9c68c30952e8d5ddbbd1ba14733",
+  "github_artifact_sha256": "109b47eab4fcd34c99e835469b1f12d3b9fd2ec5b9b3ef8298a60ac8e43d75ee",
+  "web_cases": 4,
+  "screenshot_origin": "Actual conversation pages on the official Nexent Web client",
+  "host_lifecycle": "Temporary GitHub Linux runner"
+}

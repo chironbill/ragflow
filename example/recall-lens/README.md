@@ -35,12 +35,12 @@ git -C nexent checkout 42db9eeb6d7e5606e38db5efcec76ad4c349bdbc
 
 ## Nexent工作台部署
 
-按[中文部署文档](https://modelengine-group.github.io/nexent/zh/quick-start/installation.html)用Docker Compose安装官方工作台，从官方源码执行 `bash deploy.sh docker`。目前验收使用官方Nexent v2.9.1 SDK的 `agent_run`，带真实模型和MCP服务。完整Web工作台的登录、导入与截图还需在Docker环境验收。
+按[中文部署文档](https://modelengine-group.github.io/nexent/zh/quick-start/installation.html)用Docker Compose安装官方工作台，从官方源码执行 `bash deploy.sh docker`。已经在临时Linux运行器部署官方v2.9.1，并验证模型注册、真实知识库索引、Agent和三个Skills导入、MCP调用以及四条完整问答。Web原始轨迹和页面截图在 `evidence/workbench/`。临时实例随验证结束释放，独立部署按[工作台使用说明](工作台使用说明.md)执行。
 
 1. 在业务服务宿主启动MCP，使工作台后端能访问它。若Docker Desktop经宿主访问，运行 `python mcp_server.py --host 0.0.0.0 --port 8776`，并在MCP仓库注册 `recall-lens`、`http://host.docker.internal:8776/mcp`。Linux Docker可用容器服务名或由管理员配置的宿主地址，按实际地址更新Agent配置。
 2. 在“模型配置”登记可访问的OpenAI兼容对话端点。使用随附的小模型方案时，先启动llama.cpp，再用 `python model_bridge.py --port 8100` 提供受约束的端点。如从容器访问，按需要绑定宿主可达接口，且仅对部署网络开放。模型ID为 `qwen2.5-1.5b-q4km.gguf`。
 3. 在“Agent仓库”导入 `nexent/recall-lens-agent.zip`。确认对话模型及4个MCP工具已绑定，3个技能均启用。可将 `knowledge/召回证据索引.md` 上传至工作台知识库供人工检索，业务判定使用MCP直连的同源索引。若启用工作台向量检索，在目标租户另配向量模型。
-4. 用 `evidence/nexent/acceptance.json` 的4道题对照校验。平台截图应从工作台实测生成，随包的深色截图展示已保存的SDK真实轨迹。
+4. 用 `evidence/workbench/acceptance.json` 的4道题对照校验。随包同时留存官方Web页面截图和SDK真实轨迹，二者文件路径独立。
 
 ## 文件与来源
 
