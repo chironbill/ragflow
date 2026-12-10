@@ -56,32 +56,36 @@ def ensure_model(client,name,kind,url):
 
 
 def ensure_knowledge(client, embedding_id):
-    kb_path="/indices/"+quote(KNOWLEDGE,safe="")
-    existing=client.get("/api"+kb_path+"/files")
-    if existing.status_code!=200:
-        request(client,"POST",kb_path,json=dict(name=KNOWLEDGE,
+    marker=lookup(request(client,"GET","/indices"),"display_name",KNOWLEDGE)
+    if marker:
+        index_name=marker["name"]
+    else:
+        created=request(client,"POST","/indices/"+quote(KNOWLEDGE,safe=""),json=dict(name=KNOWLEDGE,
             description="NHTSA召回申报版本与GovInfo法规出处",embedding_model_id=embedding_id))
+        index_name=created["id"]
+    kb_path="/indices/"+quote(index_name,safe="")
     doc=ROOT/"knowledge/召回证据索引.md"
     current=request(client,"GET",kb_path+"/files")
     if doc.name not in json.dumps(current,ensure_ascii=False):
         with doc.open("rb") as stream:
             upload=request(client,"POST","/file/upload",files={"file":(doc.name,stream,"text/markdown")},
-                           data={"index_name":KNOWLEDGE,"destination":"minio","folder":"knowledge_base"})
+                           data={"index_name":index_name,"destination":"minio","folder":"knowledge_base"})
         files=[{"path_or_url":path,"filename":filename,
                 "file_id":next((r.get("file_id") for r in upload.get("file_records",[]) if r.get("object_name")==path),None)}
                for path,filename in zip(upload["uploaded_file_paths"],upload["uploaded_filenames"])]
         if not files:
             raise RuntimeError("上传后没有可索引的文件")
-        request(client,"POST","/file/process",json=dict(index_name=KNOWLEDGE,files=files,destination="minio"))
+        request(client,"POST","/file/process",json=dict(index_name=index_name,files=files,destination="minio",
+                                                       chunking_strategy="basic"))
     for _ in range(36):
-        chunks=request(client,"GET",kb_path+"/chunks")
+        chunks=request(client,"POST",kb_path+"/chunks",params={"page":1,"page_size":30})
         if "25E051" in json.dumps(chunks,ensure_ascii=False):
-            return
+            return index_name
         time.sleep(5)
     raise RuntimeError("知识库索引未在期限内返回预期公开证据")
 
 
-def import_payload(mcp):
+def import_payload(mcp,index_name):
     with ZipFile(ROOT/"nexent/recall-lens-agent.zip") as bundle:
         data=json.loads(bundle.read("agent.json"))
         skills=[{"skill_name":Path(p).stem,"skill_zip_base64":base64.b64encode(bundle.read(p)).decode("ascii")}
@@ -94,7 +98,7 @@ def import_payload(mcp):
         "inputs":json.dumps({"query":{"type":"string","description":"Search query"},
                              "index_names":{"type":"array","description":"Knowledge bases","nullable":True}}),
         "output_type":"string","source":"local",
-        "params":{"top_k":3,"index_names":[KNOWLEDGE],"search_mode":"hybrid",
+        "params":{"top_k":3,"index_names":[index_name],"search_mode":"hybrid",
                   "rerank":False,"rerank_model_name":""},
     })
     return {"agent_info":data,"skills":skills,"force_import":False}
@@ -120,9 +124,9 @@ def main():
         existing=request(client,"GET","/mcp/list")
         if not lookup(existing,"name","recall-lens") and not lookup(existing,"mcp_server_name","recall-lens"):
             request(client,"POST","/mcp/add",json=dict(name="recall-lens",server_url=a.mcp,enabled=True))
-        ensure_knowledge(client,embed)
+        index_name=ensure_knowledge(client,embed)
         print("工作台知识索引已返回公开证据",flush=True)
-        result=request(client,"POST","/agent/import",json=import_payload(a.mcp))
+        result=request(client,"POST","/agent/import",json=import_payload(a.mcp,index_name))
         agent_id=int(result["agent_id"])
         if a.publish:
             request(client,"POST",f"/agent/{agent_id}/publish",json={

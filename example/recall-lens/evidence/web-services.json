@@ -1,0 +1,8 @@
+{
+  "scope": "Local Web sidecar services",
+  "vector_dimension": 384,
+  "vector_count": 2,
+  "chat_model": "qwen2.5-1.5b-q4km.gguf",
+  "mcp": "PASS",
+  "embedding_model": "bge-small-en-v1.5-q8_0.gguf"
+}

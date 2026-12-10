@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 import httpx
-from web_import import lookup, request
+from web_import import request
 
 
 def login(c, email, password):
@@ -36,6 +36,7 @@ def main():
     p.add_argument("--gateway",required=True)
     p.add_argument("--service-ip",required=True)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--capture",action="store_true")
     a=p.parse_args()
     if a.gateway not in {"http://127.0.0.1:3000","http://127.0.0.1:30000"}:
         p.error("Disposable seeding is limited to the local runner gateway.")
@@ -62,6 +63,10 @@ def main():
         environment["RECALL_NEXENT_ACCESS_KEY"]=key
         subprocess.run([sys.executable,str(root/"web_accept.py"),"--base",a.gateway,"--out",str(a.out)],
                        env=environment,check=True)
+        if a.capture:
+            environment.update(RECALL_NEXENT_EMAIL=email,RECALL_NEXENT_PASSWORD=password)
+            subprocess.run([sys.executable,str(root/"web_capture.py"),"--base",a.gateway,
+                            "--evidence",str(a.out)],env=environment,check=True)
 
 
 if __name__=="__main__":

@@ -59,7 +59,7 @@ jobs:
           curl --retry 3 --max-time 300 -fsSL https://github.com/ggml-org/llama.cpp/releases/download/b13098/llama-b13098-bin-ubuntu-x64.tar.gz -o "$RUNNER_TEMP/llama.tar.gz"
           tar -xzf "$RUNNER_TEMP/llama.tar.gz" -C runtime/llama
           export RECALL_LLAMA_SERVER="$(find "$PWD/runtime/llama" -type f -name llama-server -print -quit)"
-          python -m pip install -r requirements.txt
+          python -m pip install -r requirements.txt playwright
           python -u install.py web
           gateway="$(docker network inspect nexent_network --format '{{(index .IPAM.Config 0).Gateway}}')"
           python -u web_services.py --bind 0.0.0.0 --allowed-host "$gateway:*" > "$RUNNER_TEMP/services.log" 2>&1 &
@@ -71,7 +71,7 @@ jobs:
           done
           curl -fsS http://127.0.0.1:8100/v1/models >/dev/null
           export RECALL_SU_PASSWORD="$(sed -n 's/^NEXENT_SUPER_ADMIN_PASSWORD=//p' "$RUNNER_TEMP/nexent/deploy/env/.env" | tr -d '"')"
-          python -u ci_web_seed.py --gateway http://127.0.0.1:3000 --service-ip "$gateway" --out "$RUNNER_TEMP/nexent-output/web-cases"
+          python -u ci_web_seed.py --gateway http://127.0.0.1:3000 --service-ip "$gateway" --out "$RUNNER_TEMP/nexent-output/web-cases" --capture
       - name: Record service status
         if: always()
         run: |

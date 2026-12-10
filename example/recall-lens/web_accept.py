@@ -32,6 +32,7 @@ def run_case(client, agent, fixture, path):
     with client.stream("POST","/api/nb/v1/chat/run",json=request,
                        headers={"Accept":"text/event-stream"}) as response:
         response.raise_for_status()
+        conversation_id=response.headers.get("X-Conversation-Id")
         rows=list(sse(response.iter_lines()))
     path.write_text("\n".join(json.dumps(r,ensure_ascii=False) for r in rows)+"\n",encoding="utf8")
     if any(r.get("type") in {"error","agent_error"} for r in rows):
@@ -49,7 +50,10 @@ def run_case(client, agent, fixture, path):
     actual=" ".join(answer.split())
     if reference!=actual:
         raise ValueError(f"{fixture['case']}完整答复和已核验原件结论不一致，见{path}")
-    return {"case":fixture["case"],"tools":tools,"trace":path.name,"answer":answer}
+    if not conversation_id:
+        conversation_id=next((str(r["conversation_id"]) for r in rows if r.get("conversation_id")),None)
+    return {"case":fixture["case"],"question":fixture["question"],"tools":tools,
+            "trace":path.name,"answer":answer,"conversation_id":conversation_id}
 
 
 def main():
